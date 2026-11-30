@@ -1,21 +1,769 @@
 {
  "list": "nursing-jobs-us",
  "title": "US nursing jobs (RN, LPN/LVN, NP, CNA)",
- "generated_at": "2026-11-29T05:50Z",
+ "generated_at": "2026-11-30T05:50Z",
  "count": 300,
  "source": "VeritaHire - live US jobs read straight from employers' own career sites, re-checked daily",
  "license": "CC BY 4.0 - credit \"VeritaHire (veritahire.com)\"",
  "jobs": [
   {
-   "title": "Registered Nurse RN",
-   "employer": "Avalon Health Care Group",
-   "location": "Utah County, UT",
+   "title": "Registered Nurse Seasonal Contract, Med Surg Oncology, Per Diem, 6:30A-7P, Sub-Specialty Procedural",
+   "employer": "Baptist Health",
+   "location": "Boca Raton, FL",
    "remote": false,
    "employment_type": "part_time",
-   "pay_as_posted": "$36–$43/hr",
+   "pay_as_posted": "$62.00 / hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:16",
+   "url": "https://veritahire.com/j/109007885"
+  },
+  {
+   "title": "Registered Nurse - Ambulatory Surgery - Days",
+   "employer": "Endeavor Health Clinical Operations",
+   "location": "IL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$37.25–$57.74/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:11",
+   "url": "https://veritahire.com/j/108999307"
+  },
+  {
+   "title": "Registered Nurse Supervisor - SCI Fayette",
+   "employer": "Commonwealth of Pennsylvania",
+   "location": "Harrisburg, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$98K",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:10",
+   "url": "https://veritahire.com/j/108999188"
+  },
+  {
+   "title": "Health Care Nurse Surveyor",
+   "employer": "Commonwealth of Pennsylvania",
+   "location": "Harrisburg, PA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$69K–$105K",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:10",
+   "url": "https://veritahire.com/j/108999181"
+  },
+  {
+   "title": "RN Case Manager - Medical-Legal Services",
+   "employer": "Rcm Engineering Group",
+   "location": "Dallas, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80,000 - $115,000 per year",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:31",
+   "url": "https://veritahire.com/j/108968090"
+  },
+  {
+   "title": "Examiner Nurse Practitioner",
+   "employer": "Loyal Source Government Services",
+   "location": "San Diego, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$150,425.60 - $180,425.60/ year",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:26",
+   "url": "https://veritahire.com/j/108965441"
+  },
+  {
+   "title": "Licensed Vocational Nurse",
+   "employer": "Wellpath",
+   "location": "Santa Rosa, CA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$42/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:26",
+   "url": "https://veritahire.com/j/108943071"
+  },
+  {
+   "title": "Licensed Vocational Nurse (LVN) - Emergency Services",
+   "employer": "Prime Healthcare",
+   "location": "Anaheim, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$28.50–$44.40/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:25",
+   "url": "https://veritahire.com/j/108942786"
+  },
+  {
+   "title": "RN/LPN - Part Time",
+   "employer": "Meadow Ridge",
+   "location": "Mansfield, MA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$36/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:09",
+   "url": "https://veritahire.com/j/108937537"
+  },
+  {
+   "title": "CNA/HHA - Mind & Memory (PT & PD)",
+   "employer": "Meadow Ridge",
+   "location": "Mansfield, MA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$18.50/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:09",
+   "url": "https://veritahire.com/j/108937535"
+  },
+  {
+   "title": "Medical Assistant Nurse Midwives",
+   "employer": "Intermountain Health",
+   "location": "UT",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20.07–$28.59/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:03",
+   "url": "https://veritahire.com/j/108879024"
+  },
+  {
+   "title": "In-Home Nurse Practitioner or Physician Assistant Part Time -Bellingham",
+   "employer": "CVS Health",
+   "location": "Remote (Work at Home, WA)",
+   "remote": true,
+   "employment_type": "part_time",
+   "pay_as_posted": "$46.03–$99.14/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:02",
+   "url": "https://veritahire.com/j/108852313"
+  },
+  {
+   "title": "In-Home Nurse Practitioner or Physician Assistant Part Time -Portland",
+   "employer": "CVS Health",
+   "location": "Remote (Work at Home, WA)",
+   "remote": true,
+   "employment_type": "part_time",
+   "pay_as_posted": "$46.03–$99.14/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:02",
+   "url": "https://veritahire.com/j/108852298"
+  },
+  {
+   "title": "In-Home Nurse Practitioner or Physician Assistant Full Time - Portland",
+   "employer": "CVS Health",
+   "location": "Remote (Work at Home, WA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$96K–$206K",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:02",
+   "url": "https://veritahire.com/j/108852295"
+  },
+  {
+   "title": "RN- Part Time/PRN",
+   "employer": "PACS",
+   "location": "PA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$36–$42/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:49",
+   "url": "https://veritahire.com/j/108771328"
+  },
+  {
+   "title": "RN",
+   "employer": "PACS",
+   "location": "SC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$35-$37/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:49",
+   "url": "https://veritahire.com/j/108771323"
+  },
+  {
+   "title": "Certified Nursing Assistant (CNA)",
+   "employer": "PACS",
+   "location": "SC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17-18/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:49",
+   "url": "https://veritahire.com/j/108771321"
+  },
+  {
+   "title": "Professional Staff Nurse - Cardiac Tele (West Shore)",
+   "employer": "UPMC",
+   "location": "Mechanicsburg, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$ 38.96-51.73 USD",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:42",
+   "url": "https://veritahire.com/j/108764418"
+  },
+  {
+   "title": "Licensed Practical Nurse (LPN)",
+   "employer": "Lifetime Assistance, Inc.",
+   "location": "Webster, NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$28.73-$32.83 per hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:17",
+   "url": "https://veritahire.com/j/108734595"
+  },
+  {
+   "title": "Registered Nurse",
+   "employer": "Loyal Source Government Services",
+   "location": "FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$40.98/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:26",
+   "url": "https://veritahire.com/j/108965439"
+  },
+  {
+   "title": "Licensed Vocational Nurse",
+   "employer": "Loyal Source Government Services",
+   "location": "El Paso, TX",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$30.90/hr",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:26",
+   "url": "https://veritahire.com/j/108965438"
+  },
+  {
+   "title": "Nursing OR",
+   "employer": "Ventura Medstaff",
+   "location": "Tallahassee, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$122K–$132K",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:17",
+   "url": "https://veritahire.com/j/108942219"
+  },
+  {
+   "title": "CNA/HHA - Traditional / Assisted Living (FT/PT)",
+   "employer": "Meadow Ridge",
+   "location": "Mansfield, MA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$18.50/hour",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:09",
+   "url": "https://veritahire.com/j/108937536"
+  },
+  {
+   "title": "Certified Nursing Assistant / Aide C.N.A.",
+   "employer": "Fundamental",
+   "location": "Albuquerque, NM",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "USD $18.00/Hr.",
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 01:11",
+   "url": "https://veritahire.com/j/108833751"
+  },
+  {
+   "title": "Registered Nurse - Hospice/Palliative Care",
+   "employer": "Genesis HealthCare",
+   "location": "TN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:38",
+   "url": "https://veritahire.com/j/109027068"
+  },
+  {
+   "title": "Full-Time Registered Nurse (1st Shift)",
+   "employer": "Wellstone",
+   "location": "Huntsville, AL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:32",
+   "url": "https://veritahire.com/j/109024095"
+  },
+  {
+   "title": "Registered Nurse - Med Surg Renal Unit",
+   "employer": "Trinity Health",
+   "location": "Mishawaka, IN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:22",
+   "url": "https://veritahire.com/j/109016195"
+  },
+  {
+   "title": "Registered Nurse- Utilization Management",
+   "employer": "Trinity Health",
+   "location": "Langhorne, PA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:21",
+   "url": "https://veritahire.com/j/109015389"
+  },
+  {
+   "title": "Registered Nurse - MS1D Oncology - Per Diem Days",
+   "employer": "Trinity Health",
+   "location": "Langhorne, PA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:21",
+   "url": "https://veritahire.com/j/109015388"
+  },
+  {
+   "title": "Registered Nurse - Prep/Recovery - Full Time",
+   "employer": "Guthrie",
+   "location": "Sayre, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 05:12",
+   "url": "https://veritahire.com/j/109000175"
+  },
+  {
+   "title": "New to Practice Registered Nurse (RN) - Memorial Regional Medical Center",
+   "employer": "Bon Secours Health System",
+   "location": "Mechanicsville, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:52",
+   "url": "https://veritahire.com/j/108982156"
+  },
+  {
+   "title": "Dialysis RN",
+   "employer": "Encompass Health",
+   "location": "Altoona, PA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:40",
+   "url": "https://veritahire.com/j/108973233"
+  },
+  {
+   "title": "Registered Nurse",
+   "employer": "Rcm Engineering Group",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:31",
+   "url": "https://veritahire.com/j/108968123"
+  },
+  {
+   "title": "Registered Nurse/RN",
+   "employer": "Rcm Engineering Group",
+   "location": "Winston-Salem, NC",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 04:31",
+   "url": "https://veritahire.com/j/108968114"
+  },
+  {
+   "title": "Unit Manager RN",
+   "employer": "Diversicare Healthcare Services Inc.",
+   "location": "Riverchase Nursing & Rehab Center, AL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:06",
+   "url": "https://veritahire.com/j/108934020"
+  },
+  {
+   "title": "MDS Coordinator - RN - RNAC",
+   "employer": "Diversicare Healthcare Services Inc.",
+   "location": "Bessemer Nursing & Rehab Center, AL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:06",
+   "url": "https://veritahire.com/j/108933920"
+  },
+  {
+   "title": "Director of Clinical Education (RN)",
+   "employer": "Diversicare Healthcare Services Inc.",
+   "location": "Oneonta Nursing & Rehab Center, AL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:06",
+   "url": "https://veritahire.com/j/108933907"
+  },
+  {
+   "title": "CNA I",
+   "employer": "Novant Health",
+   "location": "Mount Airy, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:20",
+   "url": "https://veritahire.com/j/108824535"
+  },
+  {
+   "title": "Local Resource Team-CNA I",
+   "employer": "Novant Health",
+   "location": "Winston-Salem, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:20",
+   "url": "https://veritahire.com/j/108824524"
+  },
+  {
+   "title": "Regional Resource Team - CNA I",
+   "employer": "Novant Health",
+   "location": "Winston-Salem, NC",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 02:20",
+   "url": "https://veritahire.com/j/108824523"
+  },
+  {
+   "title": "Certified Registered Nurse Anesthetist (H)",
+   "employer": "University of Miami School of Education and Human Development",
+   "location": "Miami, FL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:53",
+   "url": "https://veritahire.com/j/108781747"
+  },
+  {
+   "title": "Registered Nurse (RN) PRN - Endoscopy",
+   "employer": "Wellstar Health System",
+   "location": "Griffin, GA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:51",
+   "url": "https://veritahire.com/j/108774802"
+  },
+  {
+   "title": "Registered Nurse (RN) PRN Surgical Services",
+   "employer": "Wellstar Health System",
+   "location": "Griffin, GA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:51",
+   "url": "https://veritahire.com/j/108774794"
+  },
+  {
+   "title": "Nurse Manager, MedSurg Orthopedic (Evenings/Nights)",
+   "employer": "Wellstar Health System",
+   "location": "Griffin, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:51",
+   "url": "https://veritahire.com/j/108774792"
+  },
+  {
+   "title": "RN Specialty Clinic - Gastroenterology (F/T Days)",
+   "employer": "Mercy",
+   "location": "MO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:50",
+   "url": "https://veritahire.com/j/108771473"
+  },
+  {
+   "title": "Occupational Therapy Assistant (COTA) - Skilled Nursing",
+   "employer": "Concept Rehab, Inc",
+   "location": "Willoughby, OH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:47",
+   "url": "https://veritahire.com/j/108768722"
+  },
+  {
+   "title": "Registered Nurse (RN) - Operating Room (OR) - St. Francis Eastside",
+   "employer": "Bon Secours Mercy Health",
+   "location": "Greenville, SC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:39",
+   "url": "https://veritahire.com/j/108759633"
+  },
+  {
+   "title": "New to Practice Registered Nurse (RN) - Memorial Regional Medical Center",
+   "employer": "Bon Secours Mercy Health",
+   "location": "Mechanicsville, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:39",
+   "url": "https://veritahire.com/j/108759291"
+  },
+  {
+   "title": "Registered Nurse (RN) - Medical PCU - St. Francis Downtown",
+   "employer": "Bon Secours Mercy Health",
+   "location": "Greenville, SC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:39",
+   "url": "https://veritahire.com/j/108759276"
+  },
+  {
+   "title": "Senior Coordinator, Clinical Research Nurse",
+   "employer": "AbbVie",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:37",
+   "url": "https://veritahire.com/j/108753458"
+  },
+  {
+   "title": "Regina School Nurse PreK-12",
+   "employer": "Iowa SchoolSpring (statewide: 103 Iowa districts)",
+   "location": "Iowa City, IA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 00:09",
+   "url": "https://veritahire.com/j/108725581"
+  },
+  {
+   "title": "Local Stepdown Registered Nurse (RN) job in Milwaukee, WI",
+   "employer": "Gifted Nurses LLC",
+   "location": "Milwaukee, WI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:33",
+   "url": "https://veritahire.com/j/108944598"
+  },
+  {
+   "title": "Local MedSurg Registered Nurse (RN) job in Evansville, IN",
+   "employer": "Gifted Nurses LLC",
+   "location": "Evansville, IN",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:33",
+   "url": "https://veritahire.com/j/108944595"
+  },
+  {
+   "title": "Local PACU Registered Nurse (RN) job in Marrero, LA",
+   "employer": "Gifted Nurses LLC",
+   "location": "Marrero, LA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:33",
+   "url": "https://veritahire.com/j/108944594"
+  },
+  {
+   "title": "RN - Emergency Department",
+   "employer": "Cleveland Clinic",
+   "location": "FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:56",
+   "url": "https://veritahire.com/j/108889553"
+  },
+  {
+   "title": "RN - Pre- and Post-Operative Department",
+   "employer": "Cleveland Clinic",
+   "location": "FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:56",
+   "url": "https://veritahire.com/j/108889552"
+  },
+  {
+   "title": "RN - ICU",
+   "employer": "Cleveland Clinic",
+   "location": "FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:56",
+   "url": "https://veritahire.com/j/108889546"
+  },
+  {
+   "title": "Certified Nursing Assistant (CNA)",
+   "employer": "Trilogy Health Services",
+   "location": "Marion, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-30",
+   "last_confirmed": "2026-11-30 03:06",
+   "url": "https://veritahire.com/j/108847512"
+  },
+  {
+   "title": "Clinical Nurse II",
+   "employer": "University of Maryland Medical System",
+   "location": "La Plata, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$42.35 - $57.40 per hour",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 04:36",
-   "url": "https://veritahire.com/j/107781026"
+   "last_confirmed": "2026-11-29 23:20",
+   "url": "https://veritahire.com/j/108666576"
+  },
+  {
+   "title": "PAM RN PRN Unit Based Tier III, Med Surg/Dialysis (Rotating)",
+   "employer": "University of Maryland Medical System",
+   "location": "Easton, MD",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$45/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 23:20",
+   "url": "https://veritahire.com/j/108666558"
+  },
+  {
+   "title": "Staff Nurse - CVICU- FT- Days @ LHAAMC",
+   "employer": "Luminis Health",
+   "location": "Annapolis, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$39–$58/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:24",
+   "url": "https://veritahire.com/j/108613190"
+  },
+  {
+   "title": "Primary Care Nurse Practitioner - Inland Empire | Bilingual Spanish/English",
+   "employer": "AllCare.ai",
+   "location": "Chino Hills, CA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$85K–$100K",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:53",
+   "url": "https://veritahire.com/j/108542029"
+  },
+  {
+   "title": "MDS Coordinator Full-Time - Registered Nurse",
+   "employer": "Little Falls Health Services",
+   "location": "Little Falls, MN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$94,723-$99,340/year",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:48",
+   "url": "https://veritahire.com/j/108486988"
+  },
+  {
+   "title": "Nursing Assistant - Registered (NAR) - PT Overnight",
+   "employer": "Little Falls Health Services",
+   "location": "Little Falls, MN",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$25.02–$27.37/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:48",
+   "url": "https://veritahire.com/j/108486986"
+  },
+  {
+   "title": "Registered Nurse, Part time",
+   "employer": "Eating Recovery Center",
+   "location": "IL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$37.50–$46.50/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:38",
+   "url": "https://veritahire.com/j/108479703"
+  },
+  {
+   "title": "RN - New Grad Residency Program - March 2027",
+   "employer": "Scripps Health",
+   "location": "San Diego, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$59.16-$85.68/hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:35",
+   "url": "https://veritahire.com/j/108477156"
+  },
+  {
+   "title": "STAT RN (Registered Nurse)",
+   "employer": "BAYADA Home Health Care",
+   "location": "Jersey City, NJ",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$35.00/hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:07",
+   "url": "https://veritahire.com/j/108416840"
+  },
+  {
+   "title": "Private Duty Registered Nurse (RN)",
+   "employer": "BAYADA Home Health Care",
+   "location": "Secaucus, NJ",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$35–$45/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:07",
+   "url": "https://veritahire.com/j/108416836"
+  },
+  {
+   "title": "Pediatric School Nurse (RN)",
+   "employer": "BAYADA Home Health Care",
+   "location": "Englewood Cliffs, NJ",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$45 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:07",
+   "url": "https://veritahire.com/j/108416832"
   },
   {
    "title": "CNA",
@@ -25,19 +773,195 @@
    "employment_type": "full_time",
    "pay_as_posted": "$17.24 - $24.35 per hour",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 04:29",
-   "url": "https://veritahire.com/j/107776993"
+   "last_confirmed": "2026-11-29 17:37",
+   "url": "https://veritahire.com/j/108410166"
   },
   {
-   "title": "Examiner Nurse Practitioner",
-   "employer": "Loyal Source Government Services",
-   "location": "Bethesda, MD",
+   "title": "Licensed Practical Nurse- Telehealth",
+   "employer": "Quick2hire",
+   "location": "Fargo, ND",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$39706 - $72263 per year",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 16:55",
+   "url": "https://veritahire.com/j/108390311"
+  },
+  {
+   "title": "RN/LPN - Minot Walk In Clinic",
+   "employer": "Quick2hire",
+   "location": "Minot, ND",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$22 - $44 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 16:55",
+   "url": "https://veritahire.com/j/108390309"
+  },
+  {
+   "title": "Nurse Resident 7 Central Medical Surgical Ortho Neurosurgery Trauma 36 Nights",
+   "employer": "Beth Israel Lahey Health",
+   "location": "MA",
    "remote": false,
    "employment_type": "full_time",
-   "pay_as_posted": "$132,104.00 - $222,104.00 / year",
+   "pay_as_posted": "$37/hr",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 02:13",
-   "url": "https://veritahire.com/j/107678338"
+   "last_confirmed": "2026-11-30 03:08",
+   "url": "https://veritahire.com/j/108258223"
+  },
+  {
+   "title": "Registered Nurse Overflow Unit (4 South) Part Time-Days",
+   "employer": "Riverside Health",
+   "location": "VA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$36.50 - $50.23/Hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:29",
+   "url": "https://veritahire.com/j/108167216"
+  },
+  {
+   "title": "Registered Nurse Overflow Unit (4 South) Part-Time-Nights",
+   "employer": "Riverside Health",
+   "location": "VA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$36.50 - $50.23/Hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:29",
+   "url": "https://veritahire.com/j/108167212"
+  },
+  {
+   "title": "Patient Care Technician (CNA), Evening Shift, Med Surg Oncology",
+   "employer": "Adventist Healthcare",
+   "location": "Silver Spring, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19.22–$25.84/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 00:47",
+   "url": "https://veritahire.com/j/108097812"
+  },
+  {
+   "title": "Registered Nurse (RN) Pre-Procedural Infusion Clinic",
+   "employer": "Inova",
+   "location": "Fairfax, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$39–$64.25/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 00:38",
+   "url": "https://veritahire.com/j/108079700"
+  },
+  {
+   "title": "Med-Surg RN",
+   "employer": "University of Maryland Medical System",
+   "location": "La Plata, MD",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$42.35 - $57.40 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 23:20",
+   "url": "https://veritahire.com/j/108014575"
+  },
+  {
+   "title": "Registered Nurse Specialist - Detroit",
+   "employer": "American Red Cross",
+   "location": "Lansing, MI",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$32.45–$43.27/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 23:16",
+   "url": "https://veritahire.com/j/107976314"
+  },
+  {
+   "title": "Day Center CNA (Certified Nursing Assistant)",
+   "employer": "Summitwest Care",
+   "location": "Grand Junction, CO",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$19 - $24 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:35",
+   "url": "https://veritahire.com/j/107951322"
+  },
+  {
+   "title": "ER | Registered Nurse | 13-Week Travel RN Contract - Chamberlain, SD",
+   "employer": "Ghr Healthcare",
+   "location": "Chamberlain, SD",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$2200 - $2320 per week",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:14",
+   "url": "https://veritahire.com/j/107884145"
+  },
+  {
+   "title": "Med/Surg | Registered Nurse | 13-Week Travel RN Contract - Dubuque, IA",
+   "employer": "Ghr Healthcare",
+   "location": "Dubuque, IA",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$1930 - $2030 per week",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:14",
+   "url": "https://veritahire.com/j/107884144"
+  },
+  {
+   "title": "ER | RN | 13-Week Travel Contract - Palmer, MA",
+   "employer": "Ghr Healthcare",
+   "location": "Palmer, MA",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": "$2250 - $2370 per week",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:14",
+   "url": "https://veritahire.com/j/107884140"
+  },
+  {
+   "title": "Registered Nurse Care Coordinator (RNCC) - Pulmonary Clinic",
+   "employer": "University of Virginia",
+   "location": "Charlottesville, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$88,212.80 - $115,793.60 annually",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:26",
+   "url": "https://veritahire.com/j/107841934"
+  },
+  {
+   "title": "Registered Nurse (RN) - Northridge Midlife Health Clinic, Outpatient",
+   "employer": "University of Virginia",
+   "location": "Charlottesville, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$38.66 - $50.97 hourly",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:26",
+   "url": "https://veritahire.com/j/107841929"
+  },
+  {
+   "title": "Medical Assistant (CMA or RMA) or Licensed Practice Nurse (LPN) - Ambulatory Float Pool - Winchester",
+   "employer": "University of Virginia",
+   "location": "Winchester, VA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20.28 - $31.43 hourly",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:26",
+   "url": "https://veritahire.com/j/107841920"
+  },
+  {
+   "title": "Registered Nurse RN",
+   "employer": "Avalon Health Care Group",
+   "location": "Utah County, UT",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": "$36–$43/hr",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 17:46",
+   "url": "https://veritahire.com/j/107781026"
   },
   {
    "title": "Patient Care Tech (Nursing)",
@@ -47,8 +971,52 @@
    "employment_type": "full_time",
    "pay_as_posted": "$19.29/Hr",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:38",
+   "last_confirmed": "2026-11-30 02:20",
    "url": "https://veritahire.com/j/107560358"
+  },
+  {
+   "title": "RN - Fam Med Bartonville",
+   "employer": "Carle Health",
+   "location": "Bartonville, IL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$33.11per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 03:09",
+   "url": "https://veritahire.com/j/108678733"
+  },
+  {
+   "title": "RN - MS Tele",
+   "employer": "Cynet Health",
+   "location": "Fond du Lac, WI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$61.67 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:13",
+   "url": "https://veritahire.com/j/108310849"
+  },
+  {
+   "title": "RN - OR",
+   "employer": "Cynet Health",
+   "location": "Tulsa, OK",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$55.17 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:13",
+   "url": "https://veritahire.com/j/108310846"
+  },
+  {
+   "title": "RN - ER",
+   "employer": "Cynet Health",
+   "location": "Winslow, AZ",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": "$58.97 per hour",
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:13",
+   "url": "https://veritahire.com/j/108310843"
   },
   {
    "title": "Nursing L&D",
@@ -58,7 +1026,7 @@
    "employment_type": null,
    "pay_as_posted": "$122K–$132K",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:58",
+   "last_confirmed": "2026-11-30 03:17",
    "url": "https://veritahire.com/j/107605917"
   },
   {
@@ -69,85 +1037,547 @@
    "employment_type": null,
    "pay_as_posted": "$94K–$104K",
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:58",
+   "last_confirmed": "2026-11-30 03:17",
    "url": "https://veritahire.com/j/107605916"
   },
   {
-   "title": "Nursing ER",
-   "employer": "Ventura Medstaff",
-   "location": "Tallahassee, FL",
+   "title": "Nurse Practitioner PRN Yakima County, Washington- Health Risk Assessments",
+   "employer": "Harmonycares",
+   "location": "Renton, WA",
    "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$98K–$109K",
+   "employment_type": "part_time",
+   "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:58",
-   "url": "https://veritahire.com/j/107605914"
+   "last_confirmed": "2026-11-30 03:13",
+   "url": "https://veritahire.com/j/108704659"
   },
   {
-   "title": "RN Hospital Clinic - Pediatric Oncology",
-   "employer": "BayCare Health System",
-   "location": "Tampa, FL",
+   "title": "Nurse Aide I",
+   "employer": "WakeMed",
+   "location": "Raleigh, NC",
    "remote": false,
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 05:30",
-   "url": "https://veritahire.com/j/107817290"
+   "last_confirmed": "2026-11-30 03:10",
+   "url": "https://veritahire.com/j/108690673"
   },
   {
-   "title": "RN Medical Group - Cardiovascular Surgery",
-   "employer": "BayCare Health System",
-   "location": "Tampa, FL",
+   "title": "Clinical Nurse I, Resident - 5B Neuro Intermediate Care",
+   "employer": "WakeMed",
+   "location": "Raleigh, NC",
    "remote": false,
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 05:30",
-   "url": "https://veritahire.com/j/107817285"
+   "last_confirmed": "2026-11-30 03:10",
+   "url": "https://veritahire.com/j/108690672"
   },
   {
-   "title": "RN - Telemetry (Travel)",
-   "employer": "Medasource",
-   "location": "Largo, FL",
+   "title": "Full Time Night Shift LPN Licensed Practical Nurse",
+   "employer": "NHC and Affiliates",
+   "location": "Cookeville, TN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 23:30",
+   "url": "https://veritahire.com/j/108686005"
+  },
+  {
+   "title": "*IN HOUSE ONLY* / Winter Session / Licensed Vocational Nurse / Site: Glacier Point / Ref 2700199",
+   "employer": "Central Unified School District (Fresno)",
+   "location": "Fresno, CA",
    "remote": false,
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 05:20",
-   "url": "https://veritahire.com/j/107808850"
+   "last_confirmed": "2026-11-29 22:27",
+   "url": "https://veritahire.com/j/108614486"
   },
   {
-   "title": "RN - Intensive Care Unit (ICU) (Travel)",
-   "employer": "Medasource",
-   "location": "North Charleston, SC",
+   "title": "*IN HOUSE ONLY* / Winter Session / Itinerant Licensed Vocational Nurse (Campus PM Only Travel) / Site: Harvest / Ref 2700198",
+   "employer": "Central Unified School District (Fresno)",
+   "location": "Fresno, CA",
    "remote": false,
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 05:20",
-   "url": "https://veritahire.com/j/107808848"
+   "last_confirmed": "2026-11-29 22:27",
+   "url": "https://veritahire.com/j/108614484"
+  },
+  {
+   "title": "*IN HOUSE ONLY* / Winter Session / Licensed Vocational Nurse / Site: Central High School East / Ref 2700200",
+   "employer": "Central Unified School District (Fresno)",
+   "location": "Fresno, CA",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:27",
+   "url": "https://veritahire.com/j/108614482"
+  },
+  {
+   "title": "Intensive Care Unit, Registered Nurse, Full-Time Nights",
+   "employer": "Orlando Health",
+   "location": "CLERMONT, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 00:49",
+   "url": "https://veritahire.com/j/108567402"
+  },
+  {
+   "title": "Licensed Practical Nurse (LPN) - PRN - Arden Courts Delray Beach",
+   "employer": "Arden Courts",
+   "location": "Delray Beach, FL",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 21:24",
+   "url": "https://veritahire.com/j/108549820"
+  },
+  {
+   "title": "Licensed Practical Nurse (LPN) - Part-time - Arden Courts Cherry Hill",
+   "employer": "Arden Courts",
+   "location": "Cherry Hill, NJ",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 21:24",
+   "url": "https://veritahire.com/j/108549819"
+  },
+  {
+   "title": "Licensed Practical Nurse (LPN) - Full-time - Arden Courts Allentown $10,000 Sign On Bonus",
+   "employer": "Arden Courts",
+   "location": "Allentown, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 21:24",
+   "url": "https://veritahire.com/j/108549818"
+  },
+  {
+   "title": "Weekend Nurse Supervisor - RN",
+   "employer": "Otterbein SeniorLife",
+   "location": "Franklin, IN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:39",
+   "url": "https://veritahire.com/j/108480983"
+  },
+  {
+   "title": "Registered Nurse (RN)",
+   "employer": "Otterbein SeniorLife",
+   "location": "Franklin, IN",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:39",
+   "url": "https://veritahire.com/j/108480980"
+  },
+  {
+   "title": "Per Diem Nurse - Pediatrics",
+   "employer": "MD Anderson Cancer Center",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:38",
+   "url": "https://veritahire.com/j/108479098"
+  },
+  {
+   "title": "Registered Nurse Admissions",
+   "employer": "Gentiva",
+   "location": "Raleigh, NC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:58",
+   "url": "https://veritahire.com/j/108451327"
+  },
+  {
+   "title": "RN - Registered Nurse - Med/Surg Orthopedics - Days",
+   "employer": "BayCare Health System",
+   "location": "Lutz, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:37",
+   "url": "https://veritahire.com/j/108440229"
+  },
+  {
+   "title": "RN - Registered Nurse - PACU",
+   "employer": "BayCare Health System",
+   "location": "Dunedin, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:37",
+   "url": "https://veritahire.com/j/108440228"
   },
   {
    "title": "RN - Progressive Care Unit (PCU) (Travel)",
    "employer": "Medasource",
-   "location": "Largo, FL",
+   "location": "Weatherford, TX",
    "remote": false,
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 05:20",
-   "url": "https://veritahire.com/j/107808844"
+   "last_confirmed": "2026-11-29 18:28",
+   "url": "https://veritahire.com/j/108434928"
   },
   {
-   "title": "Registered Nurse/RN",
-   "employer": "Rcm Engineering Group",
-   "location": "Orangeburg, SC",
+   "title": "RN - Telemetry (Travel)",
+   "employer": "Medasource",
+   "location": "Alexandria, LA",
    "remote": false,
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 01:49",
-   "url": "https://veritahire.com/j/107649059"
+   "last_confirmed": "2026-11-29 18:28",
+   "url": "https://veritahire.com/j/108434926"
+  },
+  {
+   "title": "RN - Operating Room (OR) (Travel)",
+   "employer": "Medasource",
+   "location": "Panama City, FL",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:28",
+   "url": "https://veritahire.com/j/108434918"
+  },
+  {
+   "title": "RN - Flower Hospital - Rehabilitation",
+   "employer": "ProMedica Senior Care",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:17",
+   "url": "https://veritahire.com/j/108421439"
+  },
+  {
+   "title": "RN - Fremont Memorial Hospital - Emergency Center",
+   "employer": "ProMedica Senior Care",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:17",
+   "url": "https://veritahire.com/j/108421438"
+  },
+  {
+   "title": "Registered Nurse GHC (055)",
+   "employer": "Mass General Brigham",
+   "location": "MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 17:16",
+   "url": "https://veritahire.com/j/108405461"
+  },
+  {
+   "title": "Clinic Nurse- RN or LPN",
+   "employer": "Quick2hire",
+   "location": "Park River, ND",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 16:55",
+   "url": "https://veritahire.com/j/108390310"
+  },
+  {
+   "title": "Nursing - RN",
+   "employer": "Active Day",
+   "location": "Greer, SC",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 05:07",
+   "url": "https://veritahire.com/j/108347501"
+  },
+  {
+   "title": "Registered Nurse - Silver Spring, MD",
+   "employer": "Cell Staff",
+   "location": "Silver Spring, MD",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:55",
+   "url": "https://veritahire.com/j/108334780"
+  },
+  {
+   "title": "Registered Nurse - Mason City, IA",
+   "employer": "Cell Staff",
+   "location": "Mason City, IA",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:55",
+   "url": "https://veritahire.com/j/108334767"
+  },
+  {
+   "title": "Registered Nurse - Spokane, WA",
+   "employer": "Cell Staff",
+   "location": "Spokane, WA",
+   "remote": false,
+   "employment_type": "contract",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:55",
+   "url": "https://veritahire.com/j/108334759"
+  },
+  {
+   "title": "Nursing Assistant",
+   "employer": "Appalachian Regional Healthcare (arh)",
+   "location": "Hinton, WV",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 04:26",
+   "url": "https://veritahire.com/j/108308512"
+  },
+  {
+   "title": "Vascular Access Specialty Pediatric Nurse Inpatient- Part-time",
+   "employer": "Vanderbilt University Medical Center",
+   "location": "Nashville, TN",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 03:25",
+   "url": "https://veritahire.com/j/108276732"
+  },
+  {
+   "title": "Registered Nurse - Belle Meade Cancer Infusion Clinic",
+   "employer": "Vanderbilt University Medical Center",
+   "location": "Nashville, TN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 03:25",
+   "url": "https://veritahire.com/j/108276705"
+  },
+  {
+   "title": "Part Time / PRN Wound Care Nurse Practitioner",
+   "employer": "Clinimetrics",
+   "location": "KS",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:57",
+   "url": "https://veritahire.com/j/108267914"
+  },
+  {
+   "title": "Research RN-Surprise",
+   "employer": "Ironwood Cancer and Research Centers",
+   "location": "Chandler, AZ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 02:38",
+   "url": "https://veritahire.com/j/108241388"
+  },
+  {
+   "title": "RN -Oncology -*Sign on Bonus Qualified Applicants-Chandler",
+   "employer": "Ironwood Cancer and Research Centers",
+   "location": "Chandler, AZ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 02:38",
+   "url": "https://veritahire.com/j/108241373"
+  },
+  {
+   "title": "Assisted Living Coordinator (LPN)",
+   "employer": "Trilogy Health Services",
+   "location": "Eastgate, OH",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 03:06",
+   "url": "https://veritahire.com/j/108209911"
+  },
+  {
+   "title": "RN-Surgical Services Lead",
+   "employer": "University of Mississippi Medical Center",
+   "location": "Jackson, MS",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:08",
+   "url": "https://veritahire.com/j/108141478"
+  },
+  {
+   "title": "RN-OR Service Coordinator",
+   "employer": "University of Mississippi Medical Center",
+   "location": "Jackson, MS",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:08",
+   "url": "https://veritahire.com/j/108141477"
+  },
+  {
+   "title": "RN-PRN-Interventional Endoscopy-Rotating Shift",
+   "employer": "University of Mississippi Medical Center",
+   "location": "Ridgeland, MS",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:08",
+   "url": "https://veritahire.com/j/108141476"
+  },
+  {
+   "title": "LPN",
+   "employer": "Sevita",
+   "location": "Albany, GA",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:00",
+   "url": "https://veritahire.com/j/108118008"
+  },
+  {
+   "title": "Full Time LVN",
+   "employer": "St. Paul's Senior Services",
+   "location": "SAN DIEGO, CA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 00:13",
+   "url": "https://veritahire.com/j/108068730"
+  },
+  {
+   "title": "Acute Care Pediatric Nurse Practitioner",
+   "employer": "Dermatology Times",
+   "location": "Galveston, TX",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:50",
+   "url": "https://veritahire.com/j/108055744"
+  },
+  {
+   "title": "Nurse (RN/LPN)",
+   "employer": "Journey",
+   "location": "Calhoun, GA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:55",
+   "url": "https://veritahire.com/j/107964017"
+  },
+  {
+   "title": "PRN Primary Nurse Practitioner",
+   "employer": "Clinimetrics",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 17:02",
+   "url": "https://veritahire.com/j/107962800"
+  },
+  {
+   "title": "Registered Nurse, Mother/Baby, Per Diem (nights)",
+   "employer": "NYU Langone Health",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:28",
+   "url": "https://veritahire.com/j/107932628"
+  },
+  {
+   "title": "Registered Nurse, Labor&Delivery, Per Diem (nights)",
+   "employer": "NYU Langone Health",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:28",
+   "url": "https://veritahire.com/j/107932616"
+  },
+  {
+   "title": "Per Diem Registered Nurse- Infusion, Cancer Center 34th Street *Experience Required*",
+   "employer": "NYU Langone Health",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:28",
+   "url": "https://veritahire.com/j/107932615"
+  },
+  {
+   "title": "Outpatient Registered Nurse - RN",
+   "employer": "Fresenius Medical Care",
+   "location": "Tampa, FL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 22:23",
+   "url": "https://veritahire.com/j/107921954"
+  },
+  {
+   "title": "Registered Nurse - Pre-Op/PACU & Procedure Room FULL TIME 4 or 5 days a week",
+   "employer": "AMSURG",
+   "location": "West Orange, NJ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:03",
+   "url": "https://veritahire.com/j/107871941"
+  },
+  {
+   "title": "Registered Nurse RN",
+   "employer": "American Senior Communities",
+   "location": "Indianapolis, IN",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 20:02",
+   "url": "https://veritahire.com/j/107864468"
   },
   {
    "title": "Registered Nurse RN Mental Health",
@@ -157,7 +1587,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 01:51",
+   "last_confirmed": "2026-11-30 04:30",
    "url": "https://veritahire.com/j/107604299"
   },
   {
@@ -168,7 +1598,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:46",
+   "last_confirmed": "2026-11-30 03:06",
    "url": "https://veritahire.com/j/107594372"
   },
   {
@@ -179,7 +1609,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:31",
+   "last_confirmed": "2026-11-30 02:38",
    "url": "https://veritahire.com/j/107582022"
   },
   {
@@ -190,8 +1620,52 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:15",
+   "last_confirmed": "2026-11-30 02:32",
    "url": "https://veritahire.com/j/107568623"
+  },
+  {
+   "title": "New Graduate Registered Nurse",
+   "employer": "Yale New Haven Health",
+   "location": "Westerly, RI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-30 01:50",
+   "url": "https://veritahire.com/j/108659860"
+  },
+  {
+   "title": "NURSING SCHOOL CRITICAL CARE TECHNICIAN - PATIENT CARE SERVICES POOL",
+   "employer": "Cooper University Health Care",
+   "location": "Camden, NJ",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 23:12",
+   "url": "https://veritahire.com/j/108653525"
+  },
+  {
+   "title": "Registered Nurses RN",
+   "employer": "Otterbein SeniorLife",
+   "location": "Gahanna, OH",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 19:39",
+   "url": "https://veritahire.com/j/108480981"
+  },
+  {
+   "title": "RN - Registered Nurse Department Pool - PACU",
+   "employer": "BayCare Health System",
+   "location": "Tampa, FL",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-11-29",
+   "last_confirmed": "2026-11-29 18:37",
+   "url": "https://veritahire.com/j/108440230"
   },
   {
    "title": "Certified Nurse Attendant",
@@ -201,7 +1675,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 02:07",
+   "last_confirmed": "2026-11-30 04:56",
    "url": "https://veritahire.com/j/107668674"
   },
   {
@@ -212,7 +1686,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 02:07",
+   "last_confirmed": "2026-11-30 04:56",
    "url": "https://veritahire.com/j/107668665"
   },
   {
@@ -223,52 +1697,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 02:03",
+   "last_confirmed": "2026-11-30 04:40",
    "url": "https://veritahire.com/j/107656995"
-  },
-  {
-   "title": "Travel PCU Registered Nurse (RN) job in Niles, MI",
-   "employer": "Gifted Nurses LLC",
-   "location": "Niles, MI",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 01:19",
-   "url": "https://veritahire.com/j/107620369"
-  },
-  {
-   "title": "Travel ICU Registered Nurse (RN) job in Chattanooga, TN",
-   "employer": "Gifted Nurses LLC",
-   "location": "Chattanooga, TN",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 01:19",
-   "url": "https://veritahire.com/j/107620366"
-  },
-  {
-   "title": "Travel Wound Care Registered Nurse (RN) job in Atlanta, GA",
-   "employer": "Gifted Nurses LLC",
-   "location": "Atlanta, GA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 01:19",
-   "url": "https://veritahire.com/j/107620365"
-  },
-  {
-   "title": "APP - Nurse Practitioner or Physician Assistant | Urgent Care",
-   "employer": "Sanford Health",
-   "location": "Rapid City, SD",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-29",
-   "last_confirmed": "2026-11-29 00:19",
-   "url": "https://veritahire.com/j/107572893"
   },
   {
    "title": "Registered Nurse, Oncology",
@@ -278,19 +1708,8 @@
    "employment_type": "part_time",
    "pay_as_posted": "$39.58–$78.93/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:21",
+   "last_confirmed": "2026-11-30 00:48",
    "url": "https://veritahire.com/j/107441722"
-  },
-  {
-   "title": "AM CNA",
-   "employer": "PACS",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20-$27/HR",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:14",
-   "url": "https://veritahire.com/j/107432477"
   },
   {
    "title": "Part-Time Nursing Assistant/Patient Care Technician - Stem Cell Transplant (6 West)",
@@ -300,7 +1719,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$ 19.4-30.14 USD",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:07",
+   "last_confirmed": "2026-11-30 00:42",
    "url": "https://veritahire.com/j/107428361"
   },
   {
@@ -311,7 +1730,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$46–$76.26/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
+   "last_confirmed": "2026-11-30 00:38",
    "url": "https://veritahire.com/j/107421968"
   },
   {
@@ -322,19 +1741,8 @@
    "employment_type": "part_time",
    "pay_as_posted": "$18.58–$25.01/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:36",
+   "last_confirmed": "2026-11-30 00:04",
    "url": "https://veritahire.com/j/107380320"
-  },
-  {
-   "title": "Certified Nursing Assistant (CNA) - Nights",
-   "employer": "University of Maryland Medical System",
-   "location": "La Plata, MD",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$17.68 - $24.76 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:04",
-   "url": "https://veritahire.com/j/107334282"
   },
   {
    "title": "Med Surg Nursing Assistant, Full-Time",
@@ -344,7 +1752,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$17.50 per hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:59",
+   "last_confirmed": "2026-11-29 23:11",
    "url": "https://veritahire.com/j/107328185"
   },
   {
@@ -355,7 +1763,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$20.00/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:49",
+   "last_confirmed": "2026-11-29 22:58",
    "url": "https://veritahire.com/j/107317275"
   },
   {
@@ -366,30 +1774,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$60,200 to $107,400 annually",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:56",
+   "last_confirmed": "2026-11-29 22:09",
    "url": "https://veritahire.com/j/107292331"
-  },
-  {
-   "title": "Registered Nurse - Med/Surg Tele | 13-Week Local RN Contract - Bridgeport, WV",
-   "employer": "Ghr Healthcare",
-   "location": "Bridgeport, WV",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$2124 - $2360 per week",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:53",
-   "url": "https://veritahire.com/j/107255250"
-  },
-  {
-   "title": "Oncology | Registered Nurse | 13-Week Travel RN Contract - Hood River, OR",
-   "employer": "Ghr Healthcare",
-   "location": "Hood River, OR",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$2280 - $2400 per week",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:53",
-   "url": "https://veritahire.com/j/107255246"
   },
   {
    "title": "ARMC Quality Management Nurse - Patient Safety*",
@@ -399,7 +1785,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$111K–$146K",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:37",
+   "last_confirmed": "2026-11-29 19:52",
    "url": "https://veritahire.com/j/107236386"
   },
   {
@@ -410,7 +1796,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$41/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:05",
+   "last_confirmed": "2026-11-29 17:10",
    "url": "https://veritahire.com/j/107143531"
   },
   {
@@ -421,41 +1807,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$42.25/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:05",
+   "last_confirmed": "2026-11-29 17:10",
    "url": "https://veritahire.com/j/107143529"
-  },
-  {
-   "title": "Registered Nurse (RN) - Full-Time/Part-Time/Casual All Shifts",
-   "employer": "Quick2hire",
-   "location": "Sheboygan, WI",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$42 - $49 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:48",
-   "url": "https://veritahire.com/j/107130921"
-  },
-  {
-   "title": "Registered Nurse (RN) - Full-Time 2nd Shift",
-   "employer": "Quick2hire",
-   "location": "Rib Lake, WI",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$37 - $48 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:48",
-   "url": "https://veritahire.com/j/107130904"
-  },
-  {
-   "title": "Registered Nurse (Full time & Part-time) - IV Expertise Required",
-   "employer": "Quick2hire",
-   "location": "Madison, WI",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": "$30 - $40 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:48",
-   "url": "https://veritahire.com/j/107130895"
   },
   {
    "title": "RN, Inpatient, OFN",
@@ -465,7 +1818,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$56.74–$84.16/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:27",
+   "last_confirmed": "2026-11-30 05:39",
    "url": "https://veritahire.com/j/107109443"
   },
   {
@@ -476,7 +1829,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$228K–$264K",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:27",
+   "last_confirmed": "2026-11-30 05:39",
    "url": "https://veritahire.com/j/107109416"
   },
   {
@@ -487,19 +1840,8 @@
    "employment_type": "part_time",
    "pay_as_posted": "$15.00 - $16.00 / hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:12",
+   "last_confirmed": "2026-11-30 05:07",
    "url": "https://veritahire.com/j/107029899"
-  },
-  {
-   "title": "Nurse Practitioner",
-   "employer": "CVS Health",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65.50 - $73.50 an hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 01:26",
-   "url": "https://veritahire.com/j/106964317"
   },
   {
    "title": "Medical Assistant (MA) or LPN | Dermatology | Full Time",
@@ -509,7 +1851,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$19–$29.50/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 00:19",
+   "last_confirmed": "2026-11-30 02:34",
    "url": "https://veritahire.com/j/106926198"
   },
   {
@@ -520,19 +1862,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$39–$58.50/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 00:19",
+   "last_confirmed": "2026-11-30 02:34",
    "url": "https://veritahire.com/j/106926168"
-  },
-  {
-   "title": "Registered Nurse - Biochemical Genetics",
-   "employer": "Seattle Children's",
-   "location": "Seattle, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$51.60 - $91.30 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:25",
-   "url": "https://veritahire.com/j/106891497"
   },
   {
    "title": "Registered Nurse - Adolescent Medicine (1.0 FTE, Day/Evening Shift)",
@@ -542,7 +1873,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$51.60 - $91.30 per hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:25",
+   "last_confirmed": "2026-11-30 01:50",
    "url": "https://veritahire.com/j/106891479"
   },
   {
@@ -553,7 +1884,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$38.05–$75.33/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:15",
+   "last_confirmed": "2026-11-30 01:29",
    "url": "https://veritahire.com/j/106889196"
   },
   {
@@ -564,7 +1895,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$44.64 to $74.33 per hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:14",
+   "last_confirmed": "2026-11-30 01:29",
    "url": "https://veritahire.com/j/106888747"
   },
   {
@@ -575,7 +1906,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$64.85/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:50",
+   "last_confirmed": "2026-11-30 01:05",
    "url": "https://veritahire.com/j/106823126"
   },
   {
@@ -586,7 +1917,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$64.85/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:50",
+   "last_confirmed": "2026-11-30 01:05",
    "url": "https://veritahire.com/j/106823117"
   },
   {
@@ -597,7 +1928,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$54.05 - $83.90 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:43",
+   "last_confirmed": "2026-11-30 01:05",
    "url": "https://veritahire.com/j/106819907"
   },
   {
@@ -608,7 +1939,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$51.55 - $105.50 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:43",
+   "last_confirmed": "2026-11-30 01:05",
    "url": "https://veritahire.com/j/106819898"
   },
   {
@@ -619,7 +1950,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$51.55 - $105.50 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:43",
+   "last_confirmed": "2026-11-30 01:05",
    "url": "https://veritahire.com/j/106819883"
   },
   {
@@ -630,7 +1961,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$38.00 - $41.00 per hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:21",
+   "last_confirmed": "2026-11-30 00:58",
    "url": "https://veritahire.com/j/106808000"
   },
   {
@@ -641,19 +1972,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$42.11–$67.37/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:20",
+   "last_confirmed": "2026-11-30 00:49",
    "url": "https://veritahire.com/j/106790385"
-  },
-  {
-   "title": "New to Practice Registered Nurse (RN) - Memorial Regional Medical Center",
-   "employer": "Bon Secours Mercy Health",
-   "location": "Mechanicsville, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$30.51 to $48.80 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
-   "url": "https://veritahire.com/j/106756732"
   },
   {
    "title": "Unit Supervisor (RN) Emergency Department",
@@ -663,19 +1983,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$51–$82.25/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
+   "last_confirmed": "2026-11-30 00:38",
    "url": "https://veritahire.com/j/106753720"
-  },
-  {
-   "title": "Outpatient Registered Nurse (RN) - Pediatric Neurosurgery",
-   "employer": "Inova",
-   "location": "Fairfax, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$37–$59.25/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
-   "url": "https://veritahire.com/j/106753719"
   },
   {
    "title": "Certified Nursing Assistant (CNA) - Med/Surg PT Days",
@@ -685,7 +1994,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$20.80 - $31.20",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
+   "last_confirmed": "2026-11-30 00:38",
    "url": "https://veritahire.com/j/106753157"
   },
   {
@@ -696,7 +2005,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$35.50 - $53.25",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
+   "last_confirmed": "2026-11-30 00:38",
    "url": "https://veritahire.com/j/106753146"
   },
   {
@@ -707,7 +2016,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$38.20 - $57.30",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:04",
+   "last_confirmed": "2026-11-30 00:38",
    "url": "https://veritahire.com/j/106753141"
   },
   {
@@ -718,7 +2027,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$31.49–$42.51/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:17",
    "url": "https://veritahire.com/j/106750174"
   },
   {
@@ -729,7 +2038,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$52.17–$83.56/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:15",
    "url": "https://veritahire.com/j/106750103"
   },
   {
@@ -740,7 +2049,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$29.14–$39.96/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:15",
    "url": "https://veritahire.com/j/106750099"
   },
   {
@@ -751,7 +2060,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$52.17–$83.56/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:15",
    "url": "https://veritahire.com/j/106750097"
   },
   {
@@ -762,7 +2071,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$24.50/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:22",
+   "last_confirmed": "2026-11-29 23:49",
    "url": "https://veritahire.com/j/106724868"
   },
   {
@@ -773,7 +2082,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$24.50/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:22",
+   "last_confirmed": "2026-11-29 23:49",
    "url": "https://veritahire.com/j/106724859"
   },
   {
@@ -784,7 +2093,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$16–$19/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:18",
+   "last_confirmed": "2026-11-29 23:30",
    "url": "https://veritahire.com/j/106721728"
   },
   {
@@ -795,19 +2104,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$41–$45/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:18",
+   "last_confirmed": "2026-11-29 23:30",
    "url": "https://veritahire.com/j/106721705"
-  },
-  {
-   "title": "ED Clinical Coordinator RN",
-   "employer": "Centrastate Healthcare System",
-   "location": "Freehold, NJ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "A08",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:05",
-   "url": "https://veritahire.com/j/106715149"
   },
   {
    "title": "RN Emergency",
@@ -817,7 +2115,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$77.81 /Hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:05",
+   "last_confirmed": "2026-11-29 23:21",
    "url": "https://veritahire.com/j/106714794"
   },
   {
@@ -828,7 +2126,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$30.29/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:06",
+   "last_confirmed": "2026-11-29 23:22",
    "url": "https://veritahire.com/j/106709990"
   },
   {
@@ -839,7 +2137,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$190K",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:02",
+   "last_confirmed": "2026-11-29 23:18",
    "url": "https://veritahire.com/j/106705455"
   },
   {
@@ -850,7 +2148,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$116K–$135K",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:06",
+   "last_confirmed": "2026-11-29 23:22",
    "url": "https://veritahire.com/j/106704846"
   },
   {
@@ -861,7 +2159,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$35.50 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:06",
+   "last_confirmed": "2026-11-29 23:22",
    "url": "https://veritahire.com/j/106704834"
   },
   {
@@ -872,7 +2170,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$31.00 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:06",
+   "last_confirmed": "2026-11-29 23:22",
    "url": "https://veritahire.com/j/106704832"
   },
   {
@@ -883,7 +2181,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$22.60–$24.96/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:02",
+   "last_confirmed": "2026-11-29 23:19",
    "url": "https://veritahire.com/j/106701816"
   },
   {
@@ -894,7 +2192,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$40.98 - $57.86 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:57",
+   "last_confirmed": "2026-11-29 23:09",
    "url": "https://veritahire.com/j/106690866"
   },
   {
@@ -905,7 +2203,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$38.39–$54.20/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:57",
+   "last_confirmed": "2026-11-29 23:09",
    "url": "https://veritahire.com/j/106690857"
   },
   {
@@ -916,7 +2214,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$38.83 - $54.81 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:57",
+   "last_confirmed": "2026-11-29 23:09",
    "url": "https://veritahire.com/j/106690852"
   },
   {
@@ -927,7 +2225,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$30.34–$43.97/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:30",
+   "last_confirmed": "2026-11-29 22:48",
    "url": "https://veritahire.com/j/106683146"
   },
   {
@@ -938,41 +2236,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$63.55 - $65.55 an hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:09",
+   "last_confirmed": "2026-11-29 14:10",
    "url": "https://veritahire.com/j/106677036"
-  },
-  {
-   "title": "Nurse Aide- MICU/CCU- Part Time, Nights",
-   "employer": "NYU Langone Health",
-   "location": "Patchogue, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$27.52-$27.52/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:10",
-   "url": "https://veritahire.com/j/106665765"
-  },
-  {
-   "title": "Registered Nurse - Operating Room - Per Diem",
-   "employer": "NYU Langone Health",
-   "location": "Patchogue, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$70.98-$70.98/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:10",
-   "url": "https://veritahire.com/j/106665764"
-  },
-  {
-   "title": "Registered Nurse - Endoscopy - Per Diem",
-   "employer": "NYU Langone Health",
-   "location": "Patchogue, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$70.98-$70.98/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:10",
-   "url": "https://veritahire.com/j/106665754"
   },
   {
    "title": "NP Hospice PRN",
@@ -982,7 +2247,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$48.42 to $72.64 per hour",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:56",
+   "last_confirmed": "2026-11-29 22:09",
    "url": "https://veritahire.com/j/106662535"
   },
   {
@@ -993,7 +2258,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$23.63 - $35.45 hourly",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:56",
+   "last_confirmed": "2026-11-29 22:09",
    "url": "https://veritahire.com/j/106662534"
   },
   {
@@ -1004,7 +2269,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "USD $40.00/Hr.",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:55",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106661720"
   },
   {
@@ -1015,7 +2280,7 @@
    "employment_type": "contract",
    "pay_as_posted": "$51/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:18",
    "url": "https://veritahire.com/j/106660263"
   },
   {
@@ -1026,7 +2291,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$64/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106658128"
   },
   {
@@ -1037,459 +2302,8 @@
    "employment_type": "part_time",
    "pay_as_posted": "$64/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106658127"
-  },
-  {
-   "title": "Registered Nurse, Pre-Op Screening",
-   "employer": "VHC Health (Virginia Hospital Center)",
-   "location": "Arlington, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "USD $44.20/Hr.",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:33",
-   "url": "https://veritahire.com/j/106651014"
-  },
-  {
-   "title": "Registered Nurse, General Surgical/Trauma",
-   "employer": "VHC Health (Virginia Hospital Center)",
-   "location": "Arlington, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "USD $44.20/Hr.",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:33",
-   "url": "https://veritahire.com/j/106651013"
-  },
-  {
-   "title": "Outpatient Registered Nurse - RN - Dialysis",
-   "employer": "Fresenius Medical Care",
-   "location": "Union City, CA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$34.50–$63/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:39",
-   "url": "https://veritahire.com/j/106649553"
-  },
-  {
-   "title": "Hospice Registered Nurse",
-   "employer": "Riverstone Health",
-   "location": "Billings, MT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$34.52 to $50.04 hourly",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:53",
-   "url": "https://veritahire.com/j/106641640"
-  },
-  {
-   "title": "Licensed Practical Nurse (Day) : S7,500 Sign-On Bonus",
-   "employer": "Valley Hope",
-   "location": "Boonville, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$30 - $35/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:08",
-   "url": "https://veritahire.com/j/106614671"
-  },
-  {
-   "title": "Registered Nurse ( Day ) - $10,000 Sign-On Bonus",
-   "employer": "Valley Hope",
-   "location": "Boonville, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$40 - $45/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:08",
-   "url": "https://veritahire.com/j/106614616"
-  },
-  {
-   "title": "CNA Full Time 7a-7p",
-   "employer": "Covenant Living Communities and Services",
-   "location": "Carol Stream, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$19.42 - $26.18 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:07",
-   "url": "https://veritahire.com/j/106609794"
-  },
-  {
-   "title": "Certified Nursing Assistant, Full Time Day Shift",
-   "employer": "Covenant Living Communities and Services",
-   "location": "Maryville, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$17.43 - $23.75 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:07",
-   "url": "https://veritahire.com/j/106609769"
-  },
-  {
-   "title": "Nurse LPN/LVN 7P-7A Weeknights",
-   "employer": "Covenant Living Communities and Services",
-   "location": "Maryville, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$29.57 - $41.83 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:07",
-   "url": "https://veritahire.com/j/106609768"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN)",
-   "employer": "Edgewood Healthcare",
-   "location": "Eagle, ID",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$32/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:52",
-   "url": "https://veritahire.com/j/106595593"
-  },
-  {
-   "title": "Registered Nurse",
-   "employer": "Franciscan Health",
-   "location": "Crown Point, IN",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$37.00/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:50",
-   "url": "https://veritahire.com/j/106569372"
-  },
-  {
-   "title": "Virtual Nurse Practitioner - WA CO or CA Licensed",
-   "employer": "One Medical",
-   "location": "Seattle, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$59.10 to $65.50 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:36",
-   "url": "https://veritahire.com/j/106559857"
-  },
-  {
-   "title": "Virtual Family Nurse Practitioner - WA Licensed",
-   "employer": "One Medical",
-   "location": "Seattle, WA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$73.70 to $81.90 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:36",
-   "url": "https://veritahire.com/j/106559856"
-  },
-  {
-   "title": "Virtual Family Nurse Practitioner - VA Licensed",
-   "employer": "One Medical",
-   "location": "Richmond, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$73.70 to $81.90 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:36",
-   "url": "https://veritahire.com/j/106559855"
-  },
-  {
-   "title": "Speech Pathologist I (CCC-SLP): Per Diem, Atlantic Visiting Nurse, Essex County",
-   "employer": "Atlantic Health System",
-   "location": "Morristown, NJ",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$41.79/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:28",
-   "url": "https://veritahire.com/j/106556078"
-  },
-  {
-   "title": "Occupational Therapist I: Per Diem, Atlantic Visiting Nurse Morris/Warren",
-   "employer": "Atlantic Health System",
-   "location": "Morristown, NJ",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$41.79/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:28",
-   "url": "https://veritahire.com/j/106556077"
-  },
-  {
-   "title": "Occupational Therapist I: Per Diem, Atlantic Visiting Nurse, Union County",
-   "employer": "Atlantic Health System",
-   "location": "Morristown, NJ",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$41.79/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:28",
-   "url": "https://veritahire.com/j/106556076"
-  },
-  {
-   "title": "Licensed Vocational Nurse (LVN)",
-   "employer": "Adaptive Home Health",
-   "location": "Collin County, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65K–$80K",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:24",
-   "url": "https://veritahire.com/j/106553114"
-  },
-  {
-   "title": "Ambulatory Infusion Clinic Nurse",
-   "employer": "LUX Infusion",
-   "location": "Seattle, WA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$55–$65/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:22",
-   "url": "https://veritahire.com/j/106551287"
-  },
-  {
-   "title": "RN - Weekend Premium Rate Program",
-   "employer": "Riddle Village Retirement Community",
-   "location": "Media, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$43.43 - $46.18 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:22",
-   "url": "https://veritahire.com/j/106549754"
-  },
-  {
-   "title": "Infusion Registered Nurse, Per Diem - Lancaster, PA",
-   "employer": "Vivo Infusion",
-   "location": "Lancaster, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$43.00 - $46.00 / hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:21",
-   "url": "https://veritahire.com/j/106549492"
-  },
-  {
-   "title": "Infusion Registered Nurse, Per Diem - Braintree, MA",
-   "employer": "Vivo Infusion",
-   "location": "Braintree, MA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$55.00 - $58.00 / hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:21",
-   "url": "https://veritahire.com/j/106549491"
-  },
-  {
-   "title": "Infusion Registered Nurse, Full-Time - Multi-Clinic Northern Dallas, TX",
-   "employer": "Vivo Infusion",
-   "location": "Denton, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$40.00 - $42.00/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:21",
-   "url": "https://veritahire.com/j/106549490"
-  },
-  {
-   "title": "PRN RN- Bethany Village Home Health",
-   "employer": "Graceworks Lutheran Services",
-   "location": "Dayton, OH",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$33–$38/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:17",
-   "url": "https://veritahire.com/j/106543237"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN)",
-   "employer": "WellNow Urgent Care",
-   "location": "Rochester, NY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$26 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:14",
-   "url": "https://veritahire.com/j/106542733"
-  },
-  {
-   "title": "Certified Nursing Assistant",
-   "employer": "Presbyterian Homes",
-   "location": "ARLINGTON HEIGHTS, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20.35- $29.30 Hourly",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:14",
-   "url": "https://veritahire.com/j/106542612"
-  },
-  {
-   "title": "Registered Nurse",
-   "employer": "Presbyterian Homes",
-   "location": "ARLINGTON HEIGHTS, IL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$37.65- $56.47 Hourly",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:14",
-   "url": "https://veritahire.com/j/106542531"
-  },
-  {
-   "title": "Medical Assistant (MA) or Licensed Practical Nurse (LPN) - Saint Paul, MN",
-   "employer": "Planned Parenthood North Central States",
-   "location": "Saint Paul, MN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20-$25 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:57",
-   "url": "https://veritahire.com/j/106533447"
-  },
-  {
-   "title": "Afterhours Care Manager RN",
-   "employer": "Gentiva",
-   "location": "Uniontown, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$82K–$89K",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:46",
-   "url": "https://veritahire.com/j/106528865"
-  },
-  {
-   "title": "Registered Nurse General Oncology",
-   "employer": "CHOP",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$48.30–$58.15/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:45",
-   "url": "https://veritahire.com/j/106527497"
-  },
-  {
-   "title": "Now Hiring Caregivers and CNA's",
-   "employer": "Phoenix Home Care and Hospice",
-   "location": "De Soto, KS",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$18 - $20 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:31",
-   "url": "https://veritahire.com/j/106519421"
-  },
-  {
-   "title": "Registered Nurse - Acute Care Campus",
-   "employer": "Allhealth Network",
-   "location": "Littleton, CO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$40 to $47 an hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:31",
-   "url": "https://veritahire.com/j/106515972"
-  },
-  {
-   "title": "Wound Care Nurse Practitioner - Seymour, CT",
-   "employer": "Constellation Health Services",
-   "location": "Seymour, CT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$140,000.00 - $175,000.00 Base+Commission/month",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:19",
-   "url": "https://veritahire.com/j/106501535"
-  },
-  {
-   "title": "Wound Care Nurse Practitioner - Bethel, CT",
-   "employer": "Constellation Health Services",
-   "location": "Bethel, CT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$140,000.00 - $175,000.00 Base+Commission/month",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:19",
-   "url": "https://veritahire.com/j/106501529"
-  },
-  {
-   "title": "Wound Care Nurse Practitioner - Fairfield, CT",
-   "employer": "Constellation Health Services",
-   "location": "fairfield, CT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$140,000.00 - $175,000.00 Base+Commission/month",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:19",
-   "url": "https://veritahire.com/j/106501524"
-  },
-  {
-   "title": "Certified Nursing Assistant CNA",
-   "employer": "Augustana Chapel View Homes Inc",
-   "location": "Maple Plain, MN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$22.60 - $24.96 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:19",
-   "url": "https://veritahire.com/j/106500569"
-  },
-  {
-   "title": "Piercing Studio Nurse",
-   "employer": "Rowan",
-   "location": "Tampa, FL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$24-49 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:57",
-   "url": "https://veritahire.com/j/106486798"
-  },
-  {
-   "title": "Weekend Admissions Registered Nurse, RN, Home Health Visits",
-   "employer": "BAYADA Home Health Care",
-   "location": "Akron, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$53–$63/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:58",
-   "url": "https://veritahire.com/j/106483432"
-  },
-  {
-   "title": "RN Field Educator - Home Health",
-   "employer": "BAYADA Home Health Care",
-   "location": "Littleton, CO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": "$63–$68/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:58",
-   "url": "https://veritahire.com/j/106483354"
-  },
-  {
-   "title": "Certified Nursing Assistant CNA",
-   "employer": "Avalon Health Care Group",
-   "location": "Tooele, UT",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$18–$22/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:36",
-   "url": "https://veritahire.com/j/106478120"
-  },
-  {
-   "title": "Certified Nursing Assistant CNA Home Health",
-   "employer": "Avalon Health Care Group",
-   "location": "Saint George, UT",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": "$18–$22/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:36",
-   "url": "https://veritahire.com/j/106478119"
   },
   {
    "title": "Clinical Value Analysis RN Specialist",
@@ -1499,7 +2313,7 @@
    "employment_type": null,
    "pay_as_posted": "$74.34 /Hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:22",
+   "last_confirmed": "2026-11-29 21:36",
    "url": "https://veritahire.com/j/107286314"
   },
   {
@@ -1510,7 +2324,7 @@
    "employment_type": null,
    "pay_as_posted": "$42.25/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:05",
+   "last_confirmed": "2026-11-29 17:10",
    "url": "https://veritahire.com/j/107143530"
   },
   {
@@ -1521,41 +2335,8 @@
    "employment_type": null,
    "pay_as_posted": "$71.63–$98.28/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:27",
+   "last_confirmed": "2026-11-30 05:39",
    "url": "https://veritahire.com/j/107109440"
-  },
-  {
-   "title": "LPN / LVN - General",
-   "employer": "Cynet Health",
-   "location": "Rochester, NY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$45.56 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:01",
-   "url": "https://veritahire.com/j/107016545"
-  },
-  {
-   "title": "RN - MS Tele",
-   "employer": "Cynet Health",
-   "location": "Morristown, TN",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$59.19 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:01",
-   "url": "https://veritahire.com/j/107016543"
-  },
-  {
-   "title": "RN - Tele",
-   "employer": "Cynet Health",
-   "location": "St. Louis, MO",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$63.56 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:01",
-   "url": "https://veritahire.com/j/107016541"
   },
   {
    "title": "LPN, Nurse 1, Nurse 2 (PCN 027413)",
@@ -1565,7 +2346,7 @@
    "employment_type": null,
    "pay_as_posted": "$34.08–$47.95/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:16",
+   "last_confirmed": "2026-11-30 01:32",
    "url": "https://veritahire.com/j/106889692"
   },
   {
@@ -1576,7 +2357,7 @@
    "employment_type": null,
    "pay_as_posted": "$38–$40/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 00:50",
+   "last_confirmed": "2026-11-30 03:02",
    "url": "https://veritahire.com/j/106881898"
   },
   {
@@ -1587,19 +2368,8 @@
    "employment_type": null,
    "pay_as_posted": "$66.25–$92.86/hr",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:02",
+   "last_confirmed": "2026-11-29 23:18",
    "url": "https://veritahire.com/j/106705456"
-  },
-  {
-   "title": "RN - Inpatient, Med & Surg 4th Floor",
-   "employer": "Uw Health",
-   "location": "Madison, WI",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$5/hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:00",
-   "url": "https://veritahire.com/j/106696813"
   },
   {
    "title": "RN - Ambulatory, Infectious Diseases",
@@ -1609,7 +2379,7 @@
    "employment_type": null,
    "pay_as_posted": "$38.61 - $57.20 / HR",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:00",
+   "last_confirmed": "2026-11-29 23:12",
    "url": "https://veritahire.com/j/106696811"
   },
   {
@@ -1620,7 +2390,7 @@
    "employment_type": null,
    "pay_as_posted": "$38.61 - $57.20 / HR",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:00",
+   "last_confirmed": "2026-11-29 23:12",
    "url": "https://veritahire.com/j/106696808"
   },
   {
@@ -1631,63 +2401,8 @@
    "employment_type": null,
    "pay_as_posted": "$68K",
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106658129"
-  },
-  {
-   "title": "Licensed Practical Nurse Warm Springs, MT",
-   "employer": "Nitelines USA Inc",
-   "location": "Warm Springs, MT",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$55.00 per hour",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:33",
-   "url": "https://veritahire.com/j/106651146"
-  },
-  {
-   "title": "New Grad RN - Observation (West Annex) Nights (HCMC)",
-   "employer": "Johns Hopkins Medicine",
-   "location": "Columbia, MD",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$38.62/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:32",
-   "url": "https://veritahire.com/j/106651019"
-  },
-  {
-   "title": "New Grad RN - Observation (West Annex) Days (HCMC)",
-   "employer": "Johns Hopkins Medicine",
-   "location": "Columbia, MD",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$38.62/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:32",
-   "url": "https://veritahire.com/j/106651018"
-  },
-  {
-   "title": "Registered Nurse (RN) - Urgent Care",
-   "employer": "ConvenientMD",
-   "location": "Plymouth, MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$35.48–$48/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:36",
-   "url": "https://veritahire.com/j/106559508"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - Urgent Care",
-   "employer": "ConvenientMD",
-   "location": "Plymouth, MA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": "$29.43–$43.78/hr",
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:36",
-   "url": "https://veritahire.com/j/106559468"
   },
   {
    "title": "RN, Med Surg",
@@ -1697,7 +2412,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:16",
+   "last_confirmed": "2026-11-30 01:38",
    "url": "https://veritahire.com/j/107519764"
   },
   {
@@ -1708,7 +2423,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:43",
+   "last_confirmed": "2026-11-30 01:03",
    "url": "https://veritahire.com/j/107477993"
   },
   {
@@ -1719,7 +2434,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:37",
+   "last_confirmed": "2026-11-30 00:57",
    "url": "https://veritahire.com/j/107473916"
   },
   {
@@ -1730,7 +2445,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:37",
+   "last_confirmed": "2026-11-30 00:57",
    "url": "https://veritahire.com/j/107473915"
   },
   {
@@ -1741,7 +2456,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:37",
+   "last_confirmed": "2026-11-30 00:57",
    "url": "https://veritahire.com/j/107473914"
   },
   {
@@ -1752,7 +2467,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:06",
+   "last_confirmed": "2026-11-30 00:42",
    "url": "https://veritahire.com/j/107426787"
   },
   {
@@ -1763,41 +2478,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:05",
+   "last_confirmed": "2026-11-30 00:39",
    "url": "https://veritahire.com/j/107425317"
-  },
-  {
-   "title": "Travel Registered Nurse, RN, MS Tele RN",
-   "employer": "Trinity Health",
-   "location": "IA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:02",
-   "url": "https://veritahire.com/j/107419390"
-  },
-  {
-   "title": "LPN, Licensed Practical Nurse - Emergency Department",
-   "employer": "Trinity Health",
-   "location": "Dublin, OH",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:02",
-   "url": "https://veritahire.com/j/107419378"
-  },
-  {
-   "title": "RN - Registered Nurse - Emergency - Mount Carmel Dublin",
-   "employer": "Trinity Health",
-   "location": "Dublin, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:02",
-   "url": "https://veritahire.com/j/107419377"
   },
   {
    "title": "Nurse Navigator Pulmonary and Critical Care",
@@ -1807,7 +2489,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:36",
+   "last_confirmed": "2026-11-30 00:07",
    "url": "https://veritahire.com/j/107380175"
   },
   {
@@ -1818,7 +2500,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:16",
+   "last_confirmed": "2026-11-29 23:30",
    "url": "https://veritahire.com/j/107348323"
   },
   {
@@ -1829,7 +2511,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:16",
+   "last_confirmed": "2026-11-29 23:30",
    "url": "https://veritahire.com/j/107348322"
   },
   {
@@ -1840,7 +2522,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:59",
+   "last_confirmed": "2026-11-29 23:11",
    "url": "https://veritahire.com/j/107328184"
   },
   {
@@ -1851,7 +2533,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:59",
+   "last_confirmed": "2026-11-29 23:11",
    "url": "https://veritahire.com/j/107328183"
   },
   {
@@ -1862,7 +2544,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:55",
+   "last_confirmed": "2026-11-29 23:08",
    "url": "https://veritahire.com/j/107319353"
   },
   {
@@ -1877,17 +2559,6 @@
    "url": "https://veritahire.com/j/107315814"
   },
   {
-   "title": "PRN / Part Time Primary Nurse Practitioner",
-   "employer": "Clinimetrics",
-   "location": "KY",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:45",
-   "url": "https://veritahire.com/j/107315812"
-  },
-  {
    "title": "CNA / HHA FT 3pm-11pm and PT 11pm-7am and per diem",
    "employer": "Northbridge Companies",
    "location": "Tewksbury, MA",
@@ -1895,7 +2566,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:43",
+   "last_confirmed": "2026-11-29 21:56",
    "url": "https://veritahire.com/j/107289425"
   },
   {
@@ -1906,7 +2577,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:51",
+   "last_confirmed": "2026-11-29 21:05",
    "url": "https://veritahire.com/j/107272047"
   },
   {
@@ -1917,7 +2588,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:57",
+   "last_confirmed": "2026-11-29 06:02",
    "url": "https://veritahire.com/j/107206550"
   },
   {
@@ -1928,7 +2599,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:29",
+   "last_confirmed": "2026-11-29 17:36",
    "url": "https://veritahire.com/j/107152389"
   },
   {
@@ -1939,7 +2610,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:29",
+   "last_confirmed": "2026-11-29 17:36",
    "url": "https://veritahire.com/j/107152387"
   },
   {
@@ -1950,19 +2621,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:27",
+   "last_confirmed": "2026-11-30 05:42",
    "url": "https://veritahire.com/j/107109305"
-  },
-  {
-   "title": "Nursing - RN",
-   "employer": "Active Day",
-   "location": "Lexington, KY",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:53",
-   "url": "https://veritahire.com/j/107070279"
   },
   {
    "title": "Bilingual RN (Full-Time)",
@@ -1972,7 +2632,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:53",
+   "last_confirmed": "2026-11-30 05:07",
    "url": "https://veritahire.com/j/107070270"
   },
   {
@@ -1983,7 +2643,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:54",
+   "last_confirmed": "2026-11-30 05:25",
    "url": "https://veritahire.com/j/107070241"
   },
   {
@@ -1994,7 +2654,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:44",
+   "last_confirmed": "2026-11-30 05:11",
    "url": "https://veritahire.com/j/107062681"
   },
   {
@@ -2005,7 +2665,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:44",
+   "last_confirmed": "2026-11-30 05:11",
    "url": "https://veritahire.com/j/107062655"
   },
   {
@@ -2016,30 +2676,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:44",
+   "last_confirmed": "2026-11-30 05:11",
    "url": "https://veritahire.com/j/107062505"
-  },
-  {
-   "title": "Registered Nurse - Anchorage, AK",
-   "employer": "Cell Staff",
-   "location": "Anchorage, AK",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:43",
-   "url": "https://veritahire.com/j/107054955"
-  },
-  {
-   "title": "Registered Nurse - Spokane, WA",
-   "employer": "Cell Staff",
-   "location": "Spokane, WA",
-   "remote": false,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:43",
-   "url": "https://veritahire.com/j/107054951"
   },
   {
    "title": "**RN Internal Seasonal Contract (14-16 wks) - Patient Flow & Capacity - Day/Night**",
@@ -2049,7 +2687,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 00:52",
+   "last_confirmed": "2026-11-30 03:06",
    "url": "https://veritahire.com/j/106935917"
   },
   {
@@ -2060,7 +2698,7 @@
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:04",
+   "last_confirmed": "2026-11-30 02:39",
    "url": "https://veritahire.com/j/106893597"
   },
   {
@@ -2071,7 +2709,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:04",
+   "last_confirmed": "2026-11-30 02:39",
    "url": "https://veritahire.com/j/106893596"
   },
   {
@@ -2082,19 +2720,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:04",
+   "last_confirmed": "2026-11-30 02:39",
    "url": "https://veritahire.com/j/106893595"
-  },
-  {
-   "title": "Rehabilitation Nurse Technician Brain Injury Weekender Part Time Nights 12-Hours Shift Sign On Bonus Offered",
-   "employer": "Northwestern Medicine",
-   "location": "Wheaton, IL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:16",
-   "url": "https://veritahire.com/j/106889343"
   },
   {
    "title": "Rehab Nurse Tech Ortho Musculoskeletal Full Time Nights 12 Hour Shifts Sign on Bonus Offered",
@@ -2104,7 +2731,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:16",
+   "last_confirmed": "2026-11-30 01:31",
    "url": "https://veritahire.com/j/106889312"
   },
   {
@@ -2115,7 +2742,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:15",
+   "last_confirmed": "2026-11-30 01:29",
    "url": "https://veritahire.com/j/106886125"
   },
   {
@@ -2126,7 +2753,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:45",
+   "last_confirmed": "2026-11-30 01:06",
    "url": "https://veritahire.com/j/106833317"
   },
   {
@@ -2137,7 +2764,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:45",
+   "last_confirmed": "2026-11-30 01:06",
    "url": "https://veritahire.com/j/106833092"
   },
   {
@@ -2148,7 +2775,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:45",
+   "last_confirmed": "2026-11-30 01:06",
    "url": "https://veritahire.com/j/106832826"
   },
   {
@@ -2159,7 +2786,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:31",
+   "last_confirmed": "2026-11-30 00:57",
    "url": "https://veritahire.com/j/106817615"
   },
   {
@@ -2170,7 +2797,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:59",
+   "last_confirmed": "2026-11-30 01:18",
    "url": "https://veritahire.com/j/106817469"
   },
   {
@@ -2181,7 +2808,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:22",
+   "last_confirmed": "2026-11-30 00:59",
    "url": "https://veritahire.com/j/106811912"
   },
   {
@@ -2192,85 +2819,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:19",
+   "last_confirmed": "2026-11-30 00:49",
    "url": "https://veritahire.com/j/106806907"
-  },
-  {
-   "title": "RN L&D - Fulltime - Nights - W.E.S.T. Float Team",
-   "employer": "Wellstar Health System",
-   "location": "Marietta, GA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:16",
-   "url": "https://veritahire.com/j/106781855"
-  },
-  {
-   "title": "RN ED - Mid Shift (11a-11p) - WEST Float Team -",
-   "employer": "Wellstar Health System",
-   "location": "Marietta, GA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:16",
-   "url": "https://veritahire.com/j/106781852"
-  },
-  {
-   "title": "RN Med Surg - Fulltime - Nights - WEST Float Team",
-   "employer": "Wellstar Health System",
-   "location": "Marietta, GA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:16",
-   "url": "https://veritahire.com/j/106781742"
-  },
-  {
-   "title": "Nurse Manager 8 West - Baptist Health Calhoun Hospital",
-   "employer": "Orlando Health",
-   "location": "Anniston, AL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:19",
-   "url": "https://veritahire.com/j/106780452"
-  },
-  {
-   "title": "Registered Nurse - Specialty - GI - UTower - Per Diem",
-   "employer": "University of Miami School of Education and Human Development",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:17",
-   "url": "https://veritahire.com/j/106772801"
-  },
-  {
-   "title": "Advanced Practice Registered Nurse - Gastroenterology Medicine - Full Time",
-   "employer": "University of Miami School of Education and Human Development",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:17",
-   "url": "https://veritahire.com/j/106772800"
-  },
-  {
-   "title": "P100120055 Registered Nurse - Specialty - Per Diem (U)",
-   "employer": "University of Miami School of Education and Human Development",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:17",
-   "url": "https://veritahire.com/j/106772797"
   },
   {
    "title": "Registered Nurse (RN) PRN | Home Health Visits | North Pasco - New Port Richey, Port Richey, Hudson , Aripeka, Spring Hill",
@@ -2280,7 +2830,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:38",
+   "last_confirmed": "2026-11-30 00:12",
    "url": "https://veritahire.com/j/106770210"
   },
   {
@@ -2291,7 +2841,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:38",
+   "last_confirmed": "2026-11-30 00:12",
    "url": "https://veritahire.com/j/106770208"
   },
   {
@@ -2302,19 +2852,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:06",
+   "last_confirmed": "2026-11-30 00:42",
    "url": "https://veritahire.com/j/106764570"
-  },
-  {
-   "title": "Registered Nurse (RN) - Neuro Telemetry - Southside Medical Center",
-   "employer": "Bon Secours Mercy Health",
-   "location": "Petersburg, VA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:05",
-   "url": "https://veritahire.com/j/106756665"
   },
   {
    "title": "RN Case Manager",
@@ -2324,7 +2863,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:16",
    "url": "https://veritahire.com/j/106750411"
   },
   {
@@ -2335,7 +2874,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:17",
    "url": "https://veritahire.com/j/106750173"
   },
   {
@@ -2346,7 +2885,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:53",
+   "last_confirmed": "2026-11-30 00:17",
    "url": "https://veritahire.com/j/106750168"
   },
   {
@@ -2357,7 +2896,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:46",
+   "last_confirmed": "2026-11-30 00:16",
    "url": "https://veritahire.com/j/106745827"
   },
   {
@@ -2368,7 +2907,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:47",
+   "last_confirmed": "2026-11-29 22:56",
    "url": "https://veritahire.com/j/106736415"
   },
   {
@@ -2379,7 +2918,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:36",
+   "last_confirmed": "2026-11-29 22:45",
    "url": "https://veritahire.com/j/106734720"
   },
   {
@@ -2390,7 +2929,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:22",
+   "last_confirmed": "2026-11-29 23:40",
    "url": "https://veritahire.com/j/106733439"
   },
   {
@@ -2401,7 +2940,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:22",
+   "last_confirmed": "2026-11-29 23:40",
    "url": "https://veritahire.com/j/106733438"
   },
   {
@@ -2412,7 +2951,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:33",
+   "last_confirmed": "2026-11-29 22:43",
    "url": "https://veritahire.com/j/106725838"
   },
   {
@@ -2423,7 +2962,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:33",
+   "last_confirmed": "2026-11-29 22:43",
    "url": "https://veritahire.com/j/106725836"
   },
   {
@@ -2434,7 +2973,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:33",
+   "last_confirmed": "2026-11-29 22:43",
    "url": "https://veritahire.com/j/106725835"
   },
   {
@@ -2445,8 +2984,19 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:16",
+   "last_confirmed": "2026-11-29 23:30",
    "url": "https://veritahire.com/j/106721335"
+  },
+  {
+   "title": "ED Clinical Coordinator RN",
+   "employer": "Centrastate Healthcare System",
+   "location": "Freehold, NJ",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-11-28",
+   "last_confirmed": "2026-11-29 23:21",
+   "url": "https://veritahire.com/j/106715149"
   },
   {
    "title": "Registered Nurse Outpatient Department Hospital",
@@ -2456,7 +3006,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:01",
+   "last_confirmed": "2026-11-29 23:18",
    "url": "https://veritahire.com/j/106700354"
   },
   {
@@ -2467,7 +3017,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:38",
+   "last_confirmed": "2026-11-29 22:47",
    "url": "https://veritahire.com/j/106685608"
   },
   {
@@ -2478,7 +3028,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:37",
+   "last_confirmed": "2026-11-29 22:47",
    "url": "https://veritahire.com/j/106685548"
   },
   {
@@ -2489,7 +3039,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:37",
+   "last_confirmed": "2026-11-29 22:47",
    "url": "https://veritahire.com/j/106685546"
   },
   {
@@ -2500,7 +3050,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:09",
+   "last_confirmed": "2026-11-29 14:10",
    "url": "https://veritahire.com/j/106677206"
   },
   {
@@ -2511,7 +3061,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:12",
+   "last_confirmed": "2026-11-29 22:28",
    "url": "https://veritahire.com/j/106665971"
   },
   {
@@ -2522,7 +3072,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:12",
+   "last_confirmed": "2026-11-29 22:28",
    "url": "https://veritahire.com/j/106665968"
   },
   {
@@ -2533,7 +3083,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:10",
+   "last_confirmed": "2026-11-29 22:28",
    "url": "https://veritahire.com/j/106665686"
   },
   {
@@ -2544,7 +3094,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:06",
+   "last_confirmed": "2026-11-29 22:24",
    "url": "https://veritahire.com/j/106664286"
   },
   {
@@ -2555,7 +3105,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:06",
+   "last_confirmed": "2026-11-29 22:24",
    "url": "https://veritahire.com/j/106664285"
   },
   {
@@ -2566,7 +3116,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:06",
+   "last_confirmed": "2026-11-29 22:24",
    "url": "https://veritahire.com/j/106664284"
   },
   {
@@ -2577,7 +3127,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:58",
+   "last_confirmed": "2026-11-29 22:20",
    "url": "https://veritahire.com/j/106662210"
   },
   {
@@ -2588,7 +3138,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:18",
    "url": "https://veritahire.com/j/106661161"
   },
   {
@@ -2599,437 +3149,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:57",
+   "last_confirmed": "2026-11-29 22:18",
    "url": "https://veritahire.com/j/106660973"
-  },
-  {
-   "title": "Registered Nurse (RN) Adm/Discharge (PRN)",
-   "employer": "Premier Health Partners",
-   "location": "DAYTON, OH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:55",
-   "url": "https://veritahire.com/j/106656086"
-  },
-  {
-   "title": "Nursing, Clinical - Perinatal/Medical/Surgical - Associate Instructor",
-   "employer": "Cabrillo College",
-   "location": "Aptos, CA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:24",
-   "url": "https://veritahire.com/j/106649716"
-  },
-  {
-   "title": "Nursing, Certified Nursing Assistant (CNA) - Associate Instructor",
-   "employer": "Cabrillo College",
-   "location": "Aptos, CA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:24",
-   "url": "https://veritahire.com/j/106649713"
-  },
-  {
-   "title": "Nursing, Clinical - Pediatric, Psychiatric/Mental Health/Medical-Surgical - Associate Instructor",
-   "employer": "Cabrillo College",
-   "location": "Aptos, CA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:24",
-   "url": "https://veritahire.com/j/106649704"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - PRN - Arden Courts Winter Springs",
-   "employer": "Arden Courts",
-   "location": "Winter Springs, FL",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:12",
-   "url": "https://veritahire.com/j/106648702"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - PRN - Arden Courts Avon",
-   "employer": "Arden Courts",
-   "location": "Avon, CT",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:12",
-   "url": "https://veritahire.com/j/106648701"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - Part-time - Arden Courts Allentown $5,000 Sign On Bonus",
-   "employer": "Arden Courts",
-   "location": "Allentown, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:12",
-   "url": "https://veritahire.com/j/106648700"
-  },
-  {
-   "title": "Clinical Nurse",
-   "employer": "Villas of Holly Brook",
-   "location": "Peoria, IL",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:57",
-   "url": "https://veritahire.com/j/106642314"
-  },
-  {
-   "title": "Registered Nurse I",
-   "employer": "Brown University Health (formerly Lifespan)",
-   "location": "RI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:51",
-   "url": "https://veritahire.com/j/106642310"
-  },
-  {
-   "title": "CNA",
-   "employer": "Brown University Health (formerly Lifespan)",
-   "location": "RI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:51",
-   "url": "https://veritahire.com/j/106642284"
-  },
-  {
-   "title": "Case Manager Nurse",
-   "employer": "Wvu Medicine",
-   "location": "WV",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:31",
-   "url": "https://veritahire.com/j/106638344"
-  },
-  {
-   "title": "Remote Registered Nurse (RN) - Telephone Triage | Full-Time | Monday-Friday, 8 AM-5 PM ET | Compact License Required",
-   "employer": "Call 4 Health",
-   "location": "AZ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:38",
-   "url": "https://veritahire.com/j/106637610"
-  },
-  {
-   "title": "Nurse - RN or LPN, Full Time, 2nd shift",
-   "employer": "Adrian Dominican Sisters",
-   "location": "Adrian, MI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 18:31",
-   "url": "https://veritahire.com/j/106636502"
-  },
-  {
-   "title": "Home Health RN",
-   "employer": "Graham Healthcare Group",
-   "location": "Jackson, MI",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:50",
-   "url": "https://veritahire.com/j/106603525"
-  },
-  {
-   "title": "Medical Assistant or LPN",
-   "employer": "Franciscan Health",
-   "location": "Indianapolis, IN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:50",
-   "url": "https://veritahire.com/j/106568846"
-  },
-  {
-   "title": "Certified Nursing Assistant CNA",
-   "employer": "American Senior Communities",
-   "location": "New Castle, IN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:49",
-   "url": "https://veritahire.com/j/106566852"
-  },
-  {
-   "title": "Licensed Practical Nurse LPN",
-   "employer": "American Senior Communities",
-   "location": "New Castle, IN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:49",
-   "url": "https://veritahire.com/j/106566762"
-  },
-  {
-   "title": "Registered Nurse RN",
-   "employer": "American Senior Communities",
-   "location": "New Castle, IN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:49",
-   "url": "https://veritahire.com/j/106566657"
-  },
-  {
-   "title": "Nurse, RN - Per Diem - Nights 7pm-7am (35714)",
-   "employer": "Odyssey Behavioral Healthcare",
-   "location": "Warminster, PA",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:27",
-   "url": "https://veritahire.com/j/106555983"
-  },
-  {
-   "title": "Registered Nurse - PRN Nights - 7pm-7am (35716)",
-   "employer": "Odyssey Behavioral Healthcare",
-   "location": "Battle Creek, MI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:27",
-   "url": "https://veritahire.com/j/106555959"
-  },
-  {
-   "title": "Nurse Full Time Nights (35712)",
-   "employer": "Odyssey Behavioral Healthcare",
-   "location": "Anderson, IN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:27",
-   "url": "https://veritahire.com/j/106555923"
-  },
-  {
-   "title": "Licensed Vocational Nurse (LVN/LPN)",
-   "employer": "Adaptive Home Health",
-   "location": "Cleveland, TX",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 17:24",
-   "url": "https://veritahire.com/j/106553250"
-  },
-  {
-   "title": "Registered Nurse",
-   "employer": "Gentiva",
-   "location": "St Louis, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:46",
-   "url": "https://veritahire.com/j/106528867"
-  },
-  {
-   "title": "Afterhours Registered Nurse",
-   "employer": "Gentiva",
-   "location": "Knoxville, TN",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:46",
-   "url": "https://veritahire.com/j/106528850"
-  },
-  {
-   "title": "LPN/RN Home Care DAY SHIFT AVAILABLE (Children to Young Adults)",
-   "employer": "Phoenix Home Care and Hospice",
-   "location": "Mexico, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:31",
-   "url": "https://veritahire.com/j/106519390"
-  },
-  {
-   "title": "LPN/RN Home Care DAY SHIFT (children to young adults)",
-   "employer": "Phoenix Home Care and Hospice",
-   "location": "Cairo, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:31",
-   "url": "https://veritahire.com/j/106519389"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner PMHNP - Part Time",
-   "employer": "The Jewish Board (JBFCS)",
-   "location": "Brooklyn, NY",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:29",
-   "url": "https://veritahire.com/j/106518546"
-  },
-  {
-   "title": "Nurse Aide",
-   "employer": "Hudson Regional Hospital",
-   "location": "Secaucus, NJ",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:21",
-   "url": "https://veritahire.com/j/106506462"
-  },
-  {
-   "title": "Clinical Assistant (RMA/CMA/LPN/ATC/EMT) - Fort Mill",
-   "employer": "OrthoCarolina",
-   "location": "SC",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:19",
-   "url": "https://veritahire.com/j/106500637"
-  },
-  {
-   "title": "RN Education Specialist - Clinical Education",
-   "employer": "Ou Health",
-   "location": "OK",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:09",
-   "url": "https://veritahire.com/j/106486862"
-  },
-  {
-   "title": "Vascular Surgery - Physician Assistant or Nurse Practitioner",
-   "employer": "Hartford HealthCare",
-   "location": "Hartford, CT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:59",
-   "url": "https://veritahire.com/j/106486452"
-  },
-  {
-   "title": "Colleague Health RN",
-   "employer": "Hartford HealthCare",
-   "location": "New Britain, CT",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:59",
-   "url": "https://veritahire.com/j/106485899"
-  },
-  {
-   "title": "Registered Nurse (RN) - Urology",
-   "employer": "Hartford HealthCare",
-   "location": "Meriden, CT",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:59",
-   "url": "https://veritahire.com/j/106485870"
-  },
-  {
-   "title": "Senior Living Registered Nurse",
-   "employer": "BAYADA Home Health Care",
-   "location": "Dover, NH",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:58",
-   "url": "https://veritahire.com/j/106483380"
-  },
-  {
-   "title": "Registered Nurse for Home Health",
-   "employer": "AdvisaCare",
-   "location": "Holland, MI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:37",
-   "url": "https://veritahire.com/j/106479243"
-  },
-  {
-   "title": "Per Diem Infusion Registered Nurse",
-   "employer": "AdvisaCare",
-   "location": "Muskegon, MI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:37",
-   "url": "https://veritahire.com/j/106479197"
-  },
-  {
-   "title": "Part Time Hospice Registered Nurse or Licensed Practical Nurse",
-   "employer": "AdvisaCare",
-   "location": "Muskegon, MI",
-   "remote": false,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:37",
-   "url": "https://veritahire.com/j/106479174"
-  },
-  {
-   "title": "RN/LPN Unit Manager",
-   "employer": "Reliant Care Management",
-   "location": "Somerset, MA",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:36",
-   "url": "https://veritahire.com/j/106478053"
-  },
-  {
-   "title": "Registered Nurse Supervisor",
-   "employer": "Reliant Care Management",
-   "location": "Kansas City, MO",
-   "remote": false,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 04:36",
-   "url": "https://veritahire.com/j/106478049"
   },
   {
    "title": "Nursing Assistant",
@@ -3039,30 +3160,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 23:02",
+   "last_confirmed": "2026-11-30 01:09",
    "url": "https://veritahire.com/j/107494887"
-  },
-  {
-   "title": "LVN/LPN",
-   "employer": "PACS",
-   "location": "FL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:14",
-   "url": "https://veritahire.com/j/107432476"
-  },
-  {
-   "title": "CNA",
-   "employer": "PACS",
-   "location": "FL",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:14",
-   "url": "https://veritahire.com/j/107432475"
   },
   {
    "title": "Registered Nurse - Home Health - Case Manager",
@@ -3072,7 +3171,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:58",
+   "last_confirmed": "2026-11-29 19:15",
    "url": "https://veritahire.com/j/107209996"
   },
   {
@@ -3083,7 +3182,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 03:57",
+   "last_confirmed": "2026-11-29 17:05",
    "url": "https://veritahire.com/j/107138338"
   },
   {
@@ -3094,7 +3193,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:51",
+   "last_confirmed": "2026-11-30 05:05",
    "url": "https://veritahire.com/j/107055281"
   },
   {
@@ -3105,7 +3204,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 02:08",
+   "last_confirmed": "2026-11-30 01:27",
    "url": "https://veritahire.com/j/107020025"
   },
   {
@@ -3116,7 +3215,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:19",
+   "last_confirmed": "2026-11-30 00:49",
    "url": "https://veritahire.com/j/106782434"
   },
   {
@@ -3127,7 +3226,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 22:19",
+   "last_confirmed": "2026-11-30 00:49",
    "url": "https://veritahire.com/j/106782316"
   },
   {
@@ -3138,19 +3237,19 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:50",
+   "last_confirmed": "2026-11-30 00:17",
    "url": "https://veritahire.com/j/106748585"
   },
   {
-   "title": "New Nurse Graduate-RN",
-   "employer": "Dialysis Clinic, Inc.",
-   "location": "Spartanburg, SC",
+   "title": "RN - Inpatient, Med & Surg 4th Floor",
+   "employer": "Uw Health",
+   "location": "Madison, WI",
    "remote": false,
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 21:01",
-   "url": "https://veritahire.com/j/106700263"
+   "last_confirmed": "2026-11-29 23:12",
+   "url": "https://veritahire.com/j/106696813"
   },
   {
    "title": "Certified Registered Nurse Practitioner (CRNP)",
@@ -3160,7 +3259,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:28",
+   "last_confirmed": "2026-11-29 22:37",
    "url": "https://veritahire.com/j/106682769"
   },
   {
@@ -3171,7 +3270,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:24",
+   "last_confirmed": "2026-11-29 22:39",
    "url": "https://veritahire.com/j/106679612"
   },
   {
@@ -3182,7 +3281,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 20:24",
+   "last_confirmed": "2026-11-29 22:39",
    "url": "https://veritahire.com/j/106679610"
   },
   {
@@ -3193,7 +3292,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:55",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106661756"
   },
   {
@@ -3204,107 +3303,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:55",
+   "last_confirmed": "2026-11-29 22:08",
    "url": "https://veritahire.com/j/106661635"
-  },
-  {
-   "title": "Licensed Practical Nurse",
-   "employer": "Bridgemark Healthcare",
-   "location": "MO",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:43",
-   "url": "https://veritahire.com/j/106652756"
-  },
-  {
-   "title": "Hospice Clinical Liaison RN",
-   "employer": "Brighton Hospice",
-   "location": "Milwaukee, WI",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:41",
-   "url": "https://veritahire.com/j/106651818"
-  },
-  {
-   "title": "Conference Center Camp Nurse",
-   "employer": "Mount Hermon",
-   "location": "Mount Hermon, CA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 19:24",
-   "url": "https://veritahire.com/j/106648908"
-  },
-  {
-   "title": "Registered Nurse RN",
-   "employer": "Nuclear Care Partners",
-   "location": "Golden, CO",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:45",
-   "url": "https://veritahire.com/j/106526733"
-  },
-  {
-   "title": "Hospice (CNA)",
-   "employer": "Eden Health (home Health, Hospice, Home Care)",
-   "location": "Spokane, WA",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-28 16:44",
-   "url": "https://veritahire.com/j/106526732"
-  },
-  {
-   "title": "Senior Psychiatric Nurse Practitioner PMHNP",
-   "employer": "The Jewish Board (JBFCS)",
-   "location": "NY",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:29",
-   "url": "https://veritahire.com/j/106518547"
-  },
-  {
-   "title": "Licensed Practical Nurse (Lpn/Lvn)",
-   "employer": "Aveanna Healthcare",
-   "location": "Annandale, NJ",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:08",
-   "url": "https://veritahire.com/j/106486882"
-  },
-  {
-   "title": "In Home Healthcare RN - Low Acuity Nights",
-   "employer": "Aveanna Healthcare",
-   "location": "Weatherford, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:08",
-   "url": "https://veritahire.com/j/106486880"
-  },
-  {
-   "title": "In home Healthcare LVN - Low Acuity Days (School Case)",
-   "employer": "Aveanna Healthcare",
-   "location": "Justin, TX",
-   "remote": false,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-11-28",
-   "last_confirmed": "2026-11-29 05:08",
-   "url": "https://veritahire.com/j/106486879"
   }
  ]
 }
