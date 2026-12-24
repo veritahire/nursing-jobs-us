@@ -17,310 +17,310 @@ around 2.9 million live jobs free at [veritahire.com](https://veritahire.com/sea
 Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritahire/us-entry-level-jobs) · [US Internships and Co-ops](https://github.com/veritahire/us-internships) · [Remote Jobs in the US](https://github.com/veritahire/remote-jobs-us) · [US Jobs That Post Their Pay](https://github.com/veritahire/jobs-with-pay-us)
 
 <!-- jobs:start -->
-**300 jobs**, updated 2026-12-23. Every one was confirmed on the employer's own career site in the last 3 days.
+**300 jobs**, updated 2026-12-24. Every one was confirmed on the employer's own career site in the last 3 days.
 
 | Role | Employer | Location | Pay (as posted) | Type | Posted | |
 |---|---|---|---|---|---|---|
-| Part Time CNA - Certified Nurse Assistant | Meadow Ridge | Thornwood, NY | $20.75/hr | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142623399) |
-| Medical Staff Associate - RN or LPN or Paramedic or Advanced EMT | CSL | ROCKFORD, IL | $22.77–$39.30/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142609545) |
-| Registered Nurse RN Transition Specialist Division Team Altamonte Springs, Apopka, Winter Garden, Minneola, and Winter Park | AdventHealth | FL | $31.86–$59.27/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142595585) |
-| Registered Nurse RN Transition Specialist Division Team East Orlando, Lake Nona, Celebration, Kissimmee & Orlando | AdventHealth | FL | $31.86–$59.27/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142595524) |
-| Care Partner (CNA) Full Time 11p-7a | Maplewood Senior Living | DC | $19–$22/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142595425) |
-| Care Partner (CNA) Full Time 3pm-11p | Maplewood Senior Living | DC | $19–$22/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142595083) |
-| LVN - Part Time | Shriners Children's | CA | $35.30 - 49.83/hour | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142580260) |
-| Family Nurse Practitioner | Careatc | Delafield, WI | $150,000-$160,000 annually | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142578645) |
-| Registered Nurse-Procedure Room-Full Time Day Shift | SIH | IL | $31.25–$49.06/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142548818) |
-| Nurse Practitioner - Women's Health | Allina Health | MN | $129,400 to $145,000 per year | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142525925) |
-| OP Nurse Coordinator I | UPMC | Pittsburgh, PA | $ 30.82-53.34 USD | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142514802) |
-| Professional Staff Nurse - The Birthplace - FT Nights | UPMC | Williamsport, PA | $ 41.0-53.28 USD | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142514752) |
-| OR/PACU RN (PRN) | US Fertility | BALTIMORE, MD | $38 to $43 per hour | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142513920) |
-| Fertility Nurse Case Manager | US Fertility | Chicago, IL | $72,000 to $84,000 per year | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142513918) |
-| Certified Nursing Assistant, FT (3rd Shift M-F 11P-7A) | White Oak Manor | White Oak of Spartanburg - Spartanburg, SC | $19.00 - $23.00 Hourly | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142513902) |
-| Registered Nurse - MOUD | Westchester Jewish Community Services | Yonkers, NY | $80,000 - $90,000 annually | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142512646) |
-| LPN - PT w/benefits & AM Shift | La Crosse County | West Salem, WI | $24.23–$29.84/hr | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142512631) |
-| REGISTERED NURSE - PT w/benefits & AM shift | La Crosse County | West Salem, WI | $34.18–$42.07/hr | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142512630) |
-| AHD Assistant Nurse Manager | Alameda Health System | Alameda, CA | $64.99–$108.31/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142512140) |
-| Seasonal Camp Nurse-Marblehead YMCA | Ymca of the North Shore | LynchVan Otterloo YMCA - Marblehead, MA | $30.00 - $42.00 Hourly | Contract | 2026-12-23 | [View](https://veritahire.com/j/142490482) |
-| BR Outreach Coord Clinical - RN or LPN | Deborah Heart and Lung Center | Browns Mills, NJ | $30.05 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142489963) |
-| RN Clinical Supervisor- Per Diem (Syracuse) | All Metro Health Care | Syracuse, NY | $35–$60/hr | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142486450) |
-| Weekly TOP Pay $38+ an hour/Best Place to be a Nurse! (LPN/RN) | IntelliChoice Home Care | Calabash, NC | $37–$38/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142465866) |
-| TOP $40/HR Nurse Pay(LPN or RN) / Flexible Scheduling / Family Vibes | IntelliChoice Home Care | Rolesville, NC | $32–$40/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142465842) |
-| Registered Nurse FT Days | The Recovery Village (Advanced Recovery Systems) | Roswell, GA | $41/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142461067) |
-| Advanced Practice Provider, PA or NP - Float | CHC of Snohomish County | Everett, WA | $118K–$155K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142439268) |
-| Clinical Care Coordinator LPN or BSW | CHPW | Seattle, WA | $34.36 - $52.57 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142438723) |
-| Registered Nurse / San Marcos WEEKEND | Adaptive Home Health | San Marcos, TX | $85K–$105K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142412852) |
-| Licensed Pratical Nurse (LPN/LVN) | Adaptive Home Health | Georgetown, TX | $65,000 - $85,000 /year | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142412845) |
-| Payment Integrity Nurse I | Cambia Health Solutions | Salem, OR | $77K–$105K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142412615) |
-| Registered Nurse | Galileo | Starbase, TX | $39 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142412556) |
-| Nurse Practitioner or Physician Assistant (Mobile, AL) | Ennoble Care | Mobile, AL | $105K–$130K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411844) |
-| Hospice RN Case Manager (York County, PA) | Ennoble Care | York County, PA | $90,000/yr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411825) |
-| CLINICAL RESEARCH CARE NAVIGATOR-RN | Blessing Health System | QUINCY, IL | $34.26–$51.39/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411149) |
-| CLINIC LICENSED PRACTICAL NURSE (LPN) | Blessing Health System | QUINCY, IL | $22.32/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411148) |
-| Bilingual Registered Nurse - Oscar Virtual Care | Oscar Health | Remote (TX) | $72,594 - $103,000 per year | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142409826) |
-| Certified Registered Nurse Anesthetist - Part-Time (20 hours) | MD Anderson Cancer Center | Houston, TX | $215K | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142409569) |
-| Certified Registered Nurse Anesthetist | MD Anderson Cancer Center | Houston, TX | $215K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142409567) |
-| Clinical Nurse, Outpatient - Cancer Prevention | MD Anderson Cancer Center | Houston, TX | $32.69/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142409560) |
-| Registered Nurse - Day Shift Float | St. John's Episcopal Hospital | Far Rockaway, NY | $63.21 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142408476) |
-| Registered Nurse Supervisor - Ebensburg Center (2nd Shift) | Commonwealth of Pennsylvania | Harrisburg, PA | $98K–$128K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142393376) |
-| Registered Nurse - SCI Phoenix | Commonwealth of Pennsylvania | Harrisburg, PA | $94K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142393358) |
-| Registered Nurse - SCI Cambridge Springs | Commonwealth of Pennsylvania | Harrisburg, PA | $90K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142393349) |
-| Clinical Nurse (RN) - Pre-Post Care Interventional Platform 500P Pre/Post (0.9 FTE/Full-Time, 12-Hour Rotating Shifts, Call Required) | Stanford Health Care | PALO ALTO, CA | $96.35 - $111.14 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142381408) |
-| Clinical Program/Service Line Coordinator (RN), Emergency Services Trauma - .90 FTE, Days (08HR) | Stanford Health Care | PALO ALTO, CA | $76.97 - $102.01 per hour | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142381383) |
-| Patient Care Manager (RN) - Medicine (AAU B2) | Stanford Health Care | PALO ALTO, CA | $97.18–$128.78/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142381380) |
-| Licensed Practical Nurse (LPN) | Pinnacle Treatment Centers | Fredericksburg, VA | $28–$31/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380564) |
-| Licensed Psychiatric Nurse or Licensed Vocational Nurse | Pinnacle Treatment Centers | Turlock, CA | $25 - $27 per hour | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142380356) |
-| Care Manager - Geriatric (RN, LPN, or LSW Required) | Bluestone Physician Services | Woodbury, MN | $68K–$80K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380074) |
-| Care Coordinator, RN (MSHO) | Bluestone Physician Services | New Hope, MN | $65K–$75K | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380071) |
-| Registered Nurse (RN) - Full Time- Days - $10,000 SIGN ON BONUS | Intandem | Niagara Falls, NY | $37.44 - $43.68 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380029) |
-| Licensed Practical Nurse (LPN) - Full Time - Days - $5,000 SIGN ON BONUS | Intandem | Niagara Falls, NY | $26.92- $30.04 per hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380026) |
-| To Certified Nursing Assistant FT-Andahwod | Soaring Eagle Casino & Resort | Mt Pleasant, MI | $17.19/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142379433) |
-| Registered Nurse (RN), Inpatient Oncology | Dana-farber Cancer Institute | BOSTON, MA | $44.14–$109.51/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142371761) |
-| RN - UNIT BASED EDUCATOR | The University of New Mexico Health Sciences Center | Albuquerque, NM | $38.21–$49.78/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142368031) |
-| RN - INPATIENT SUPERVISOR | The University of New Mexico Health Sciences Center | Albuquerque, NM | $41.12–$60.18/hr | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142368029) |
-| Part time Elementary School Nurse position | Winchester Public Schools (MA) | Winchester, MA | $31K | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142366468) |
-| FLOAT NURSE PRACTITIONER OR PHYSICIAN ASSISTANT | Kroger | White House, TN | $54.55 - $64.70 an hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142350750) |
-| Nurse Practitioner | Kroger | Louisville, KY | $54.95 - $64.75 an hour | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142350574) |
-| CNA- Float Pool | Palomar Health | Poway, CA | $23–$29.78/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142543815) |
-| Nurse Practitioner or Physician Assistant - Cardiac Surgery | Allina Health | MN | $56.48 to $78.15 per hour | - | 2026-12-23 | [View](https://veritahire.com/j/142525928) |
-| Nursing Assistant, 4 South (Casual) | UPMC | Erie, PA | $ 19.59-29.46 USD | - | 2026-12-23 | [View](https://veritahire.com/j/142514782) |
-| Staff Nurse - Anesthesia - 100% Days - Downtown Campus | University of Iowa | Iowa City, IA | $59K | - | 2026-12-23 | [View](https://veritahire.com/j/142512291) |
-| Staff Nurse- Stead Family Children's Operating Room Weekend Option 60% | University of Iowa | Iowa City, IA | $37K | - | 2026-12-23 | [View](https://veritahire.com/j/142512278) |
-| Nurse Care Navigator | HIMagine Solutions | Boca Raton, FL | $18 an hour | - | 2026-12-23 | [View](https://veritahire.com/j/142490402) |
-| Registered Nurse | Eating Recovery Center | IL | $37.50–$46.50/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142410671) |
-| Y7 Infusion Staff Nurse-40 hours | Dana-farber Cancer Institute | BOSTON, MA | $44.14–$109.51/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142371766) |
-| Oncology Nurse Navigator Thoracic Oncology | Dana-farber Cancer Institute | BOSTON, MA | $44.14–$109.51/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142371758) |
-| Registered Nurse RN | Nuclear Care Partners | Trinidad, CO | $40–$48/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142366654) |
-| RN Registered Nurse | Nuclear Care Partners | La Junta, CO | $48/hr | - | 2026-12-23 | [View](https://veritahire.com/j/142366652) |
-| Registered Nurse, RN, Part Time | Meadow Ridge | Meriden, CT | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142623401) |
-| HHA/CNA/PCA - Full Time | Meadow Ridge | Woodbury, NY | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142623397) |
-| Certified Nursing Assistant CNA - Ovation Sienna Hills / Washington, Utah | Ovation | WA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142618236) |
-| RN Nursing Supervisor | Ozarks Healthcare | West Plains, MO | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142618039) |
-| RN - EMERGENCY ROOM - Union General - Full Time | Union General Hospital | Blairsville, GA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142615496) |
-| Medical Staff Associate - RN or LPN | CSL | Pensacola, FL | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142609555) |
-| Registered Nurse (RN) Hospice Case Manager | St. Elizabeth | KY | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142576302) |
-| Advanced Practice Provider (NP/PA) Outpatient Surgical and Medical Spine I | Cleveland Clinic | OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142575905) |
-| Registered Nurse (RN) - Neuroscience | Lcmc Health | Marrero, LA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142555712) |
-| Registered Nurse (RN) - PRN Post Surgical | Lcmc Health | Marrero, LA | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142555709) |
-| RN Home Health PRN | Lcmc Health | New Orleans, LA | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142555706) |
-| Staff Nurse | The Brooklyn Hospital Center | Brooklyn, NY | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142554674) |
-| Registered Nurse (RN) | PurposeCare | Waynesville, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142554550) |
-| Respiratory Therapist / Nurse | Lincare | Stillwater, OK | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142554337) |
-| Nursing Faculty - PT | Education Affiliates | Westerville, OH | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142554314) |
-| CNA/Program Aide - PACE | Empath Health | Clearwater, FL | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142548440) |
-| Registered Nurse - Med Unit - 7A-7P; Full Time | Tyler Holmes Memorial Hospital | MN | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142514641) |
-| Fertility Registered Nurse (RN) Coordinator | US Fertility | West Columbia, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142513922) |
-| Registered Nurse -Infusion (PRN) | Oklahoma Cancer Specialists and Research Institute | Tulsa, OK | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142512625) |
-| Psychiatric Nursing Assistant I - Geriatric Psychiatry (2JPE) - 100% | University of Iowa | Iowa City, IA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142512285) |
-| Certified Medical Assistant or LPN, Express Care Greenwood, 1st and 2nd Shift | Self Regional | Greenwood, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488978) |
-| CNA - LNRC (Abbeville), Full Time, 3rd | Self Regional | Abbeville, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488928) |
-| Charge Nurse, LPN or RN - LNRC(Abbeville) | Self Regional | Abbeville, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488884) |
-| OR RN Clinical Coordinator | San Juan Regional Medical Center | Farmington, NM | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488328) |
-| RN PACU Full Time | San Juan Regional Medical Center | Farmington, NM | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488325) |
-| Supervisor Clinical Registered Nurse - Specials Recoveries | Cone Health | Burlington, NC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488320) |
-| RN PACU PRN | San Juan Regional Medical Center | Farmington, NM | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142488319) |
-| ARMC NICU Registered Nurse - Per Diem | Cone Health | Burlington, NC | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142488281) |
-| Registered Nurse/Licensed Practical Nurse (RN/LPN) | Giving Home Health Care | Monument Valley, UT | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142488069) |
-| Hospice Aide (CNA Required) | Common Sail Investment Group | Millersburg, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142486764) |
-| RN Clinical Supervisor- Per Diem (Corning) | All Metro Health Care | Corning, NY | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142486448) |
-| RN - Telemetry - Community Hospital Del City | INTEGRIS Health | Del City, OK | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142486136) |
-| RN Care Navigator - Neurosurgery Outpatient Clinic Baptist | INTEGRIS Health | Oklahoma City, OK | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142486062) |
-| RN Infection Preventionist - Integris South | INTEGRIS Health | Oklahoma City, OK | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142486043) |
-| Psychiatric Nurse Practitioner | MedElite Group, LLC | Ilion, NY | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142485959) |
-| Registered Nurse (RN) (25714) | Cantex Continuing Care Network | TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142484731) |
-| Certified Nursing Assistant (CNA) (25715) | Cantex Continuing Care Network | TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142484721) |
-| LVN Charge Nurse - (25732) | Cantex Continuing Care Network | TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142484643) |
-| ICU RN Contract Assignment - 36 hrs./wk. - Nights - $63/hr. | AdventHealth | Tavares, FL | - | Contract | 2026-12-23 | [View](https://veritahire.com/j/142472240) |
-| Certified Nursing Assistant II / CNAII / $1,500 Sign On Bonus | RHA Health Services | Greenville, NC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142457914) |
-| Nurse / PRN / Eastern NC | RHA Health Services | La Grange, NC | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142457877) |
-| Nurse / PRN / Western NC | RHA Health Services | Statesville, NC | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142457357) |
-| Unit Manager RN/LPN (Saturday- Wednesday 12-8pm) | Trio Healthcare | Portsmouth, VA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142439987) |
-| MedSurg Registered Nurse (Dayshift) | Appling Healthcare | Baxley, GA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142437955) |
-| Nurse Clinician II Night Shift - 4E Trauma/Surgical ICU | Harris Health System | Houston, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142436768) |
-| LVN -Correctional Health -25k Retention Bonus - JPC/Intake | Harris Health System | Houston, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142436725) |
-| Nurse Practitioner, Advanced Practice Provider | CVS Health (jobs.cvshealth.com, Oak Street) | Houston, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142432140) |
-| Registered Nurse | CVS Health (jobs.cvshealth.com, Oak Street) | Houston, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142432135) |
-| Call Center Triage Registered Nurse | CVS Health (jobs.cvshealth.com, Oak Street) | Remote (Work at Home, TX) | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142431407) |
-| RN - Outpatient Clinic (will consider LPN) | Gracemed Health Clinic | Wichita, KS | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142415500) |
-| Charge Nurse | Acadiana Management Group | Muncie, IN | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411039) |
-| Certified Nursing Assistant (CNA/PCT) | Acadiana Management Group | Charleston, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411038) |
-| Licensed Practical Nurse - $10,000 SIGN ON BONUS* | Acadiana Management Group | Charleston, SC | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411037) |
-| Licensed Practical Nurse (LPN) (Pediatric Dept.) | Health Partners of Western Ohio | Lima, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142411021) |
-| Certified Nursing Assistant - CNA/STNA | Otterbein SeniorLife | Lebanon, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142410421) |
-| Psychiatric Nurse Practitioner/Physician Assistant | Primary Health Care, Inc (phc) | Des Moines, IA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142409427) |
-| Ketamine Infusion Nurse | Serenity Mental Health Centers | Leesburg, VA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142409216) |
-| Freedom BHU Certified Nursing Assistant or Mental Health Tech - Full Time | Mercy Regional Medical Center | Ville Platte, LA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142408714) |
-| Freedom BHU Licensed Practical Nurse - Full Time (7pm - 7am) | Mercy Regional Medical Center | Ville Platte, LA | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142408713) |
-| Field Nurse Practitioner - Nassau County, NY | Advantmed | Hempstead, NY | - | Contract | 2026-12-23 | [View](https://veritahire.com/j/142384091) |
-| LPN - Inpatient setting | Ashtabula Regional Medical Center (Glenbeigh) | Ashtabula, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380082) |
-| RN - Registered Nurse | Ashtabula Regional Medical Center (Glenbeigh) | Ashtabula, OH | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142380081) |
-| Acute Dialysis Nurse (PRN) | Columbus Regional Healthcare System (crhs) | Whiteville, NC | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142374153) |
-| Student Nurse Tech w/ Stipend (PRN) | Western Missouri Medical Center | MO | - | Part-time | 2026-12-23 | [View](https://veritahire.com/j/142374119) |
-| Certified Nursing Assistant (CNA)- FT- Nights- WH Gyne Floor Rooms | Dhr Health | Edinburg, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142367580) |
-| Certified Nursing Assistant (CNA)- FT- Days- DS Endo Pre Op | Dhr Health | Edinburg, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142367576) |
-| Certified Nursing Assistant (CNA)- FT- Nights- WH Post Partum | Dhr Health | Edinburg, TX | - | Full-time | 2026-12-23 | [View](https://veritahire.com/j/142367571) |
-| RN Staff, Alliance Multi-Specialty | Cook Children's Health Care System | TX | - | - | 2026-12-23 | [View](https://veritahire.com/j/142633923) |
-| Advanced Practice Provider (NP/PA/CNS) Hematology Oncology I (East Region) | Cleveland Clinic | OH | - | - | 2026-12-23 | [View](https://veritahire.com/j/142575923) |
-| Advanced Practice Provider (NP/PA): Hospital Medicine I | Cleveland Clinic | FL | - | - | 2026-12-23 | [View](https://veritahire.com/j/142575846) |
-| Home Care Coordinator-RN | MSMC | FL | - | - | 2026-12-23 | [View](https://veritahire.com/j/142552213) |
-| RN Director of Nursing - Wahoo, Nebraska | Vetter Senior Living | Wahoo, NE | - | - | 2026-12-23 | [View](https://veritahire.com/j/142490389) |
-| Behavioral Health Hospital Dayshift RN Adult Services | Cone Health | Greensboro, NC | - | - | 2026-12-23 | [View](https://veritahire.com/j/142488350) |
-| Caregiver/CNA | Common Sail Investment Group | Oxford, MI | - | - | 2026-12-23 | [View](https://veritahire.com/j/142486926) |
-| Licensed Practical Nurse | Common Sail Investment Group | Zionsville, IN | - | - | 2026-12-23 | [View](https://veritahire.com/j/142486848) |
-| Substitute School Nurse P27-001-82 | Kanawha County Board of Education | Charleston, WV | - | - | 2026-12-23 | [View](https://veritahire.com/j/142448753) |
-| RN - ER- CROSSRIDGE | St. Bernards Healthcare | WYNNE, AR | - | - | 2026-12-23 | [View](https://veritahire.com/j/142379498) |
-| Wellness Supervisor LPN | Heritage Operations Group, LLC | Normal, IL | - | - | 2026-12-23 | [View](https://veritahire.com/j/142370678) |
-| Registered Nurse | Nuclear Care Partners | Collierville, TN | - | - | 2026-12-23 | [View](https://veritahire.com/j/142366653) |
-| Registered Nurse (RN) Case Manager, Home Health | Phoenix Home Care and Hospice | Overland Park, KS | $65K–$90K | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142233530) |
-| Part Time Caregivers and CNA's Needed | Phoenix Home Care and Hospice | Emporia, KS | $15 - $17.25 per hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142233526) |
-| Registered Nurse-Neuro Telemetry Full Time Nights | Northwestern Medicine | McHenry, IL | $38.11/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142232832) |
-| RN PER DIEM II | The University of New Mexico Health Sciences Center | Albuquerque, NM | $47.38/hr | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142232307) |
-| Licensed Vocational Nurse / Licensed Psychiatric Technician | Central Star Behavioral Health, Inc | CA | $40.50/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142217903) |
-| Certified Nurse Midwife | Pueblo Community Health Center, Inc. | Pueblo, CO | $115,807.00 - $156,681.00 Salary/year | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142213056) |
-| Registered Nurse - Aesthetics Training Provided | LaserAway | Gilbert, AZ | $40/hr | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142208667) |
-| Unit Manager RN | Avalon Health Care Group | Pasco, WA | $52–$59.71/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142204479) |
-| RN - Med Surg - Full-Time | Cibola General Hospital | NM | $38–$61.25/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142200137) |
-| CNA - Part Time | Dallas Retirement Village | Dallas Retirement Village - Dallas, OR | $22.50 - $26.11 Hourly | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142184941) |
-| Radiology Registered Nurse II - PRN | Children's National Hospital | DC | $41.69–$60.18/hr | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142178046) |
-| Licensed Practical Nurse - Health Center - PRN | LCS (Life Care Services) | Naples, FL | $28.00-$33.28 per hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142166091) |
-| Registered Nurse - Health Center - PRN | LCS (Life Care Services) | Naples, FL | $36.00-$42.79 per hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142166090) |
-| 1.0/AM- Licensed Practical Nurse (LPN) | LCS (Life Care Services) | Milwaukee, WI | $33.00 - $38.50/ hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142166088) |
-| Oncology Nurse Navigator, Full Time, Days | Uchicago Medicine | Chicago, IL | $108,990 - $127,155 a year | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142164736) |
-| Staff Nurse, Oncology/SCT - Full-Time, Days | Uchicago Medicine | US | $40.95 - $76.94 an hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142164687) |
-| Staff Nurse, Oncology/SCT - Part-Time, Days | Uchicago Medicine | US | $40.95 - $76.94 an hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142164670) |
-| Nurse Epidemiologist - Per Diem / Days - Weill Cornell | Newyork-presbyterian Hospital | NY | $95.00/Hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142160515) |
-| Care Manager (RN) - Inpatient Medicine - Weill Cornell - Days | Newyork-presbyterian Hospital | NY | $135K–$168K | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142160488) |
-| Registered Nurse - Olivewood Clinic - Full Time | Valley Children's Healthcare | Merced, CA | $49.49–$70.60/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142159265) |
-| Registered Nurse - Inpatient Oncology Unit - Full Time/ | Valley Children's Healthcare | Madera, CA | $46.25–$61.43/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142159264) |
-| Registered Nurse - Part Time - Iowa Veterans Home | State of Iowa | IA | $35.57/hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142157208) |
-| Registered Nurse - Full Time - Iowa Veterans Home | State of Iowa | IA | $35.57/hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157207) |
-| Licensed Practical Nurse - Part Time - Iowa Veterans Home | State of Iowa | IA | $30.89/hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142157205) |
-| Piercing Studio Nurse | Rowan | Dallas, TX | $24-49 per hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157113) |
-| RN - Labor&Delivery/Mother&Baby - Encinitas - Nights | Scripps Health | Encinitas, CA | $65.00-$92.00/hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157048) |
-| RN Clinic - Family Practice - Hybrid (Remote & 4S Ranch) | Scripps Health | Remote (Oceanside, CA) | $52.69-$76.42/hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157047) |
-| RN - MedSurg Tele - Float Pool - La Jolla - Nights | Scripps Health | La Jolla, CA | $59.16-$85.68/hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157044) |
-| FT LVN Beh Health | Acadia Healthcare | Indio, CA | $32–$38.75/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142151470) |
-| Part-Time Registered Nurse (RN) | Nexus Family Healing | Onarga, IL | $35–$40/hr | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142149503) |
-| Licensed Practical Nurse / LTC LPN | Quick2hire | Kimball, NE | $49 per hour | Contract | 2026-12-22 | [View](https://veritahire.com/j/142136230) |
-| Health Service Director in Training, LVN | Oakmont Senior Living | Thousand Oaks, CA | $80K–$85K | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142134854) |
-| Registered Nurse | Sevita | Benton, AR | $36 to $40 an hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142132360) |
-| RN - IV Therapy | Providence Health & Services | Portland, OR | $57.90 - $84.50 an hour | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142127257) |
-| RN - Telemetry FT Night | Providence Health & Services | San Pedro, CA | $52.47 - $77.84 an hour | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142127255) |
-| Licensed Practical Nurse- PD7.5 | Schofield Care | GreenField Terrace - Lancaster, NY | $28.25 - $33.00 Hourly | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142125538) |
-| Licensed Practical Nurse | Schofield Care | GreenField Terrace - Lancaster, NY | $28.25 - $33.00 Hourly | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142125537) |
-| Certified Nurse Aide | Schofield Care | Schofield Residence - Kenmore, NY | $18.62 - $22.25 Hourly | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142125536) |
-| Registered Nurse (RN) Home Health Care | Vns Westchester | White Plains, NY | $105,456 - $121,992 / year | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142110131) |
-| Concurrent Review Nurse, Re-Admissions RN | GuideWell | FL | $71K–$116K | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142109824) |
-| Clinical Nurse II, Maternity | Stanford Medicine Children's Health | PALO ALTO, CA | $96.35–$111.14/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142087133) |
-| Nursing Professional Development Specialist (RN) - Education and Professional Development - Days | VCU Health System | Richmond, VA | $78K–$134K | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142086300) |
-| Registered Nurse (RN) - Internal Medicine Specialties | VCU Health System | Richmond, VA | $31–$46.50/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142086298) |
-| Registered Nurse (RN) - Cardiac Main OR - Internal Traveler Program | University of Virginia | Charlottesville, VA | $67.00 hourly | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142085169) |
-| Advanced Practice Provider (NP/PA/APP) - Ambulatory Women's Health Provider | University of Virginia | Charlottesville, VA | $124,845.00 - $178,089.60 annually | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142085146) |
-| Assistant Nurse Manager / Neuro Critical Care | ChristianaCare | Newark, DE | $54.03–$86.45/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142084454) |
-| Nurse Practitioner or Physician Assistant - Parker Square | Onpoint Medical Group | Parker, CO | $110,000 - $150,000 per year | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142083060) |
-| RN Internal Traveler - Labor & Delivery | Boulder Community Health | Boulder, CO | $80-$90/hr | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142082616) |
-| RN Transitional Observation Unit - PCU RN | MultiCare | WA | $48.15–$90.83/hr | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142063931) |
-| Director, Nurse Advancement | Liberator Medical | IL | $315K | - | 2026-12-22 | [View](https://veritahire.com/j/142294143) |
-| Registered Nurse | Recovery Centers of America | Danvers, MA | $43.25-52.28/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142213504) |
-| Pediatric RN/LPN / 1-on-1 Home Care / Southwest Minneapolis | Pediatric Home Service | Minneapolis, MN | $25.00 - $31.00/hour | - | 2026-12-22 | [View](https://veritahire.com/j/142212712) |
-| Pediatric RN/LPN / 1-on-1 Home Care / Southeast Minneapolis | Pediatric Home Service | Saint Paul, MN | $25.00 - $31.00/hour | - | 2026-12-22 | [View](https://veritahire.com/j/142212711) |
-| RN - Registered Nurse - Substance Abuse - Correctional Nurse - Detox Nurse | Empro Staffing | Glenville, NY | $53/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142208706) |
-| Registered Nurse RN | Avalon Health Care Group | Kent, WA | $48–$53/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142204482) |
-| Licensed Practical Nurse LPN | Avalon Health Care Group | Kent, WA | $38–$43.65/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142204480) |
-| Corrections Nurse 3 (Nursing Supervisor, PCN 20-8211) | State of Alaska | Juneau, AK | $123K–$132K | - | 2026-12-22 | [View](https://veritahire.com/j/142200147) |
-| RN/LPN Pediatric Homecare - Trach/Vent | Star Pediatric Home Care Agency | National Park, NJ | $33-$45 per hour | - | 2026-12-22 | [View](https://veritahire.com/j/142162845) |
-| Licensed Practical Nurse | City of Chesapeake | Chesapeake, VA | $53K–$70K | - | 2026-12-22 | [View](https://veritahire.com/j/142160167) |
-| RN Beh Health | Acadia Healthcare | Indio, CA | $50/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142151501) |
-| RN Supervisor - Long Term Care | Providence Health & Services | Portland, OR | $47.31 - $73.44 an hour | - | 2026-12-22 | [View](https://veritahire.com/j/142127249) |
-| Outpatient Registered Nurse II, Primary Care at Elkton | ChristianaCare | Elkton, MD | $38.98–$62.38/hr | - | 2026-12-22 | [View](https://veritahire.com/j/142084461) |
-| Registered Nurse Crisis Services | Detroit Wayne Mental Health Authority | Detroit, MI | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142233944) |
-| Registered Nurse (RN), On Call 7 On 7 Off Hospice | Phoenix Home Care and Hospice | Jefferson City, MO | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142233535) |
-| Clinical Nurse-Neuroscience Progressive Unit Full Time Nights | Northwestern Medicine | Chicago, IL | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142232836) |
-| Registered Nurse ICU Casual Nights | Northwestern Medicine | Huntley, IL | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142232831) |
-| Registered Nurse - ICU - Nights | Phoebe Putney Health System | SC | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142224547) |
-| PRN Student Nurse Extern ICU | T.j. Regional Health | Glasgow, KY | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142213250) |
-| Staff Nurse (Acute)- RN | Holzer Health System | Jackson, OH | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142208991) |
-| Nursing Assistant/ STNA (Post Acute) | Holzer Health System | Bidwell, OH | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142208989) |
-| SCO RN Case Manager I | Element Care Pace | Lynn, MA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142208986) |
-| Medical Assistant/CNA | Cornell Scott - Hill Health Center | New Haven, CT | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142207895) |
-| 1st and 3rd Shift Licensed Practical Nurse or Registered Nurse | AdvisaCare | Berrien Springs, MI | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142206873) |
-| Nurse Educator - Surgical Services | Ascension | Jacksonville, FL | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142205500) |
-| Registered Nurse Nursery | Ascension | Murfreesboro, TN | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142204849) |
-| CNA - Full Time | Dallas Retirement Village | Dallas Retirement Village - Dallas, OR | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142184943) |
-| Psychiatric Mental Health Nurse Practitioner PMHNP | Horizon Behavioral Health | Amherst, VA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142170530) |
-| REGISTERED NURSE | Archbold Medical Center | QUITMAN, GA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142169982) |
-| Staff Nurse I One Day Surgery | Children's of Alabama | Birmingham, AL | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142169336) |
-| RN-Endo Nurse (71829) | United Digestive | GA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142167214) |
-| Urology Nurse Practitioner (NP) or Physician Assistant (PA) | Munson Healthcare | Gaylord, MI | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142166697) |
-| Neonatal Nurse Practitioner (NNP)-PRN | Munson Healthcare | Traverse City, MI | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142166695) |
-| Registered Nurse - A7 Dedicated Stroke & Neuro- FT/Nights | Munson Healthcare | Traverse City, MI | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142166687) |
-| Clinical Nurse Manager | Conway Medical Center | Conway, SC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142163324) |
-| Staff Nurse | Weekday AI | Lemoore, CA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142161943) |
-| Nursing - RN - Greer (On Call/Per Diem) | Active Day | Greer, SC | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142161356) |
-| Nursing - RN - Spartanburg (On call/Per Diem) | Active Day | Spartanburg, SC | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142161355) |
-| Nursing - RN - Greenville (On call/Per Diem) | Active Day | Greenville, SC | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142161354) |
-| Nurse Practitioner Primary Care | Eventus Wholehealth | Charlottesville, VA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142160522) |
-| LVN or RN - TM 6am-2pm | Blue Skies of Texas | Blue Skies Mission - San Antonio, TX | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142159966) |
-| Resident Services Aide (HHA/CNA) Full Time: 3PM-11PM | The Bristal Assisted Living | Wayne, NJ | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142159497) |
-| Resident Services Aide (HHA/CNA) Full Time: 7AM-3PM | The Bristal Assisted Living | Wayne, NJ | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142159496) |
-| RN Endoscopy- RWMC | CharterCARE Health Partners | Providence, RI | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142157098) |
-| Licensed Practical Nurse | University of Miami School of Education and Human Development | Miami, FL | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142154233) |
-| Licensed Practical Nurse (LPN) Full-time 1st shift (Dementia Unit) | Pleasant View Communities | PA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142137229) |
-| Licensed Practical Nurse (PRN) | Quick2hire | Omaha, NE | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142136229) |
-| LPN/RN- Night Shift (Sign on BONUS $5,000 RN; $2500 LPN) | Quick2hire | Lincoln, NE | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142136228) |
-| Registered Nurse (RN) - Physician Practice - Charleston OBGYN | Roper St. Francis Healthcare | Charleston, SC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142136206) |
-| Registered Nurse (RN) - Surgical PCU - Roper Hospital - Weekend Only | Roper St. Francis Healthcare | Charleston, SC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142136149) |
-| Registered Nurse (RN) Care Manager - Case Management - Mt. Pleasant Hospital | Roper St. Francis Healthcare | Mt. Pleasant, SC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142136144) |
-| Registered Nurse | Wexford Health Sources | Holden, WV | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142135816) |
-| Licensed Practical Nurse-PRN | Wexford Health Sources | Memphis, TN | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142135812) |
-| Night Nurse / Same Day Pay | Allegro Senior Living, LLC | Sevierville, TN | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142135550) |
-| Peer Review Coordinator RN, Risk Management | Southeast Georgia Health System | Brunswick, GA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142135060) |
-| Registered Nurse (RN) - PACU | Main Line Health | Wynnewood, PA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142134065) |
-| Licensed Practical Nurse | Sevita | Follansbee, WV | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142133447) |
-| CNA | Sevita | El Paso, TX | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142130473) |
-| Medical Staff Associate - LPN/RN/LVN/AEMT/Paramedic | CSL | WEBSTER, TX | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142110195) |
-| Registered Nurse , Home Health Care (LHCSA) | Vns Westchester | White Plains, NY | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142110129) |
-| CERTIFIED OCCUPATIONAL THERAPY ASSISTANT (COTA) - WOODLANDS NURSING AND REHABILITATION CENTER | Liberty Senior Living | Fayetteville, NC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142109012) |
-| PHYSICAL THERAPIST (PT) - WOODLANDS NURSING AND REHABILITATION CENTER | Liberty Senior Living | Fayetteville, NC | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142109010) |
-| CMA/RMA OR LPN | State of Franklin Healthcare Associates | TN | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142108908) |
-| PATIENT CARE COORDINATOR (LPN) | State of Franklin Healthcare Associates | TN | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142108904) |
-| Nursing Assistant (MHO) | Beacon Health System (Memorial Hospital of South Bend) | South Bend, IN | - | Part-time | 2026-12-22 | [View](https://veritahire.com/j/142093340) |
-| Registered Nurse - Orange, CA | Cell Staff | Orange, CA | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142087267) |
-| Registered Nurse - Spokane, WA | Cell Staff | Spokane, WA | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142087265) |
-| Registered Nurse - West Des Moines, IA | Cell Staff | West Des Moines, IA | - | Contract | 2026-12-22 | [View](https://veritahire.com/j/142087264) |
-| ASC RN Manager | Upperline Health | Cockeysville, MD | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142086593) |
-| Licensed Practical Nurse - LTC | Good Shepherd Rehabilitation | Allentown, PA | - | Full-time | 2026-12-22 | [View](https://veritahire.com/j/142083265) |
-| Registered Nurse | Tennessee Oncology | TNO - DDU / Nashville, TN | - | - | 2026-12-22 | [View](https://veritahire.com/j/142249746) |
-| LPN-Family | Central Florida Health Care, Inc. | Sebring, FL | - | - | 2026-12-22 | [View](https://veritahire.com/j/142234083) |
-| LPN-Adults | Central Florida Health Care, Inc. | Sebring, FL | - | - | 2026-12-22 | [View](https://veritahire.com/j/142234082) |
-| Registered Nurse II | Clarity Child Guidance Center | SAN ANTONIO, TX | - | - | 2026-12-22 | [View](https://veritahire.com/j/142215633) |
-| Behavioral Health Registered Nurse | San Ysidro Health | San Diego, CA | - | - | 2026-12-22 | [View](https://veritahire.com/j/142214437) |
-| PACE Day Health Services, LVN | San Ysidro Health | San Diego, CA | - | - | 2026-12-22 | [View](https://veritahire.com/j/142214436) |
-| Weekdays / Pediatric Home Health RN/LPN near Long Island, KS | Pediatric Home Service | Long Island, KS | - | - | 2026-12-22 | [View](https://veritahire.com/j/142212714) |
-| SHCC-HOME CARE NURSE | Sparrow Health System | Lansing, MI | - | - | 2026-12-22 | [View](https://veritahire.com/j/142211936) |
-| Registered Nurse - Labor & Delivery (.75 FTE) | Western Wisconsin Health | Baldwin, WI | - | - | 2026-12-22 | [View](https://veritahire.com/j/142209734) |
-| Hospice RN | Lower Cape Fear Lifecare | Elizabethtown, NC | - | - | 2026-12-22 | [View](https://veritahire.com/j/142209311) |
-| REGISTERED NURSE-CARDIAC REHAB | Decatur County Memorial Hospital | Greensburg, IN | - | - | 2026-12-22 | [View](https://veritahire.com/j/142208260) |
-| Licensed Practical Nurse | Coastal Family Health Center, Inc. | Saucier, MS | - | - | 2026-12-22 | [View](https://veritahire.com/j/142208080) |
-| Registered Nurse Critical Care | Ascension | Murfreesboro, TN | - | - | 2026-12-22 | [View](https://veritahire.com/j/142204818) |
-| RN Case Manager Home Health - Richmond, CA | Neogen Care | Hayward, CA | - | - | 2026-12-22 | [View](https://veritahire.com/j/142204563) |
-| RN Case Manager Home Health - Berkeley, CA | Neogen Care | Hayward, CA | - | - | 2026-12-22 | [View](https://veritahire.com/j/142204537) |
-| Registered Nurse (RN) - Urgent Care | ConvenientMD | Merrimack, NH | - | - | 2026-12-22 | [View](https://veritahire.com/j/142184651) |
-| Licensed Practical Nurse (LPN) - Urgent Care | ConvenientMD | Littleton, NH | - | - | 2026-12-22 | [View](https://veritahire.com/j/142184633) |
-| MDS Nurse - RN | Windsor House Inc. | OH | - | - | 2026-12-22 | [View](https://veritahire.com/j/142167208) |
-| Vocational Nurse (LVN) -Stringfellow Unit | UTMB Health | Rosharon, TX | - | - | 2026-12-22 | [View](https://veritahire.com/j/142156139) |
-| Nurse Clinician III (RN) - Labor & Delivery Galveston (Casual) | UTMB Health | Galveston, TX | - | - | 2026-12-22 | [View](https://veritahire.com/j/142156135) |
-| Vocational Nurse (LVN) - Ellis County Jail | UTMB Health | Waxahachie, TX | - | - | 2026-12-22 | [View](https://veritahire.com/j/142156132) |
-| Licensed Practical Nurse | Wexford Health Sources | Holden, WV | - | - | 2026-12-22 | [View](https://veritahire.com/j/142135814) |
-| SPEECH LANGUAGE PATHOLOGIST (SLP) - GOLDEN YEARS NURSING HOME | Liberty Senior Living | Falcon, NC | - | - | 2026-12-22 | [View](https://veritahire.com/j/142109007) |
-| Nurse Case Manager | Chesapeake Employers' Insurance Company | Towson, MD | - | - | 2026-12-22 | [View](https://veritahire.com/j/142087258) |
-| Travel Telemetry Registered Nurse (RN) job in Pikeville, KY | Gifted Nurses LLC | Pikeville, KY | - | - | 2026-12-22 | [View](https://veritahire.com/j/142086397) |
-| Travel Emergency Room Registered Nurse (RN) job in Overland Park, KS | Gifted Nurses LLC | Overland Park, KS | - | - | 2026-12-22 | [View](https://veritahire.com/j/142086396) |
-| Travel Telemetry Registered Nurse (RN) job in San Antonio, TX | Gifted Nurses LLC | San Antonio, TX | - | - | 2026-12-22 | [View](https://veritahire.com/j/142086395) |
-| Health Care Assistant/Certified Nursing Assistant | Hennepin Healthcare | Minneapolis, MN | - | - | 2026-12-22 | [View](https://veritahire.com/j/142086339) |
-| Clinic Supervisor RN (1.0 FTE) - Ambulatory Surgical Clinics | Hennepin Healthcare | Minneapolis, MN | - | - | 2026-12-22 | [View](https://veritahire.com/j/142086337) |
-| OR / RN - Registered Nurse | VyTalent Solutions | Columbia, SC | - | - | 2026-12-22 | [View](https://veritahire.com/j/142084513) |
-| PACU / RN - Registered Nurse | VyTalent Solutions | Columbia, SC | - | - | 2026-12-22 | [View](https://veritahire.com/j/142084511) |
-| Stepdown/IMC/PCU / RN - Registered Nurse | VyTalent Solutions | Boone, NC | - | - | 2026-12-22 | [View](https://veritahire.com/j/142084510) |
+| Critical Care Nurse (CCT RN) - Full-Time or Part-Time | Protransport-1 | Rancho Cordova, CA | $57.00/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144126121) |
+| RN - Hospice Intake Lead | Samaritan | Mt Laurel, NJ | $77,126 - $98,342 annually | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144125540) |
+| RN Registered Nurse | BAYADA Home Health Care | Chesterfield, VA | $52–$56/hr | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144115615) |
+| Registered Nurse, RN- Hospice | BAYADA Home Health Care | Pennsauken, NJ | $45-$48/hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144115608) |
+| RN Float - Alexandria Family Medicine Clinic | Sanford Health | MN | $16–$23/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144107319) |
+| LPN - Licensed Practical Nurse - Medical Patient Intervention Unit - Multiple Shifts | Uab Medicine | Birmingham, AL | $22.90 - $37.25 / hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144099916) |
+| Certified Nursing Assistant CNA 11-7 | Commonwealth Care of Roanoke | Potomac Falls Health & Rehab - STERLING, VA | $20.50 - $24.50 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144097627) |
+| Certified Nursing Assistant 7-3 | Commonwealth Care of Roanoke | Potomac Falls Health & Rehab - STERLING, VA | $20.50 - $24.50 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144097615) |
+| Travel RN ICU - Passaic, NJ - $2252 Est. Wkly | Armstaffing | Passaic, NJ | $2252.89 per week | Contract | 2026-12-24 | [View](https://veritahire.com/j/144095857) |
+| Nurse Case Manager I | Elevance Health | Roanoke, VA | $64K–$116K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144092424) |
+| NURSE-PEDIATRICS - PEDIATRICS CLINIC | Aspirus Health | Duluth, MN | $34.79–$50.09/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144092348) |
+| Nurse Practitioner | ChenMed | Atlanta, GA | $113K–$162K | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144091305) |
+| Registered Nurse (RN) - Primary Care Clinic | Uva Health | Charlottesville, VA | $38.66 - $50.97 hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144085397) |
+| Registered Nurse (RN) - Ehlers Danlos Center | Uva Health | Charlottesville, VA | $38.66 - $50.97 hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144085218) |
+| Licensed Practical Nurse-Cancer Center | Uva Health | Culpeper, VA | $22.31 - $36.95 hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144085209) |
+| Baylor Hospice Registered Nurse - Milford, CT | Constellation Health Services | Milford, CT | $50.00 - $55.00 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144079856) |
+| Hospice RN Case Manager - New Haven | Constellation Health Services | New Haven, CT | $48.00 - $52.00 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144079800) |
+| RN Clinical Liaison (Hospice) - Alexandria, VA | Constellation Health Services | Alexandria, VA | $90,000.00 - $105,000.00 Salary/year | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144079742) |
+| Assistant Clinical Manager - (RN) Emergency Room (Full Time, Nights 10hrs) | Rady Children's Hospital Auxiliary | Orange, CA | $134K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144071302) |
+| RN Field Supervisor - Home Care | Fcp Live-in | STUART FL - Stuart, FL | $80,000.00 - $82,000.00 Salary/year | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144068351) |
+| RN - Somerset (Part time) #2515 | Parker Health Group | Somerset, NJ | $46–$61.77/hr | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144067915) |
+| Licensed Practical Nurse - PCI | State of Ohio | Orient, OH | $60K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144059793) |
+| RN - Evening Shift | American Healthcare, LLC - Heritage Hall Healthcare and Rehabilitation Centers | Dillwyn, VA | $35.00 - $47.04 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144053658) |
+| Patient Care Nurse Supervisor, Medical Telemetry, $20,000 Bonus, FT, 6:30P-7A | Baptist Health | Boca Raton, FL | $46.02 - $61.21 / hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144052104) |
+| Licensed Practical Nurse/LPN Per Diem Various Shifts | Inspīr Senior Living | Plainsboro, NJ | $35.00/hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144048545) |
+| Registered Nurse - Triage - Heart Center of MetroWest - Framingham | Tufts Medicine | Framingham, MA | $34.79–$43.49/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144048320) |
+| RN I, Clinical Nurse - Ambulatory, Pulmonary Medicine | Tufts Medicine | Lowell, MA | $34.79–$43.49/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144048311) |
+| Manager, Nursing - Prep/Recovery Unit - Full Time | Guthrie | Binghamton, NY | $48.11–$75.08/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144046389) |
+| Registered Nurse - PACU - Full Time | Guthrie | Binghamton, NY | $40–$54.12/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144046388) |
+| Registered Nurse RN 2500 Bonus | Augustana Chapel View Homes Inc | Plymouth, MN | $36.00 - $44.50 / hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144044554) |
+| Licensed Practical Nurse LPN 2500 Bonus | Augustana Chapel View Homes Inc | Plymouth, MN | $28.90 - $35.50 / hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144044553) |
+| Licensed Practical Nurse LPN | Augustana Chapel View Homes Inc | Oxford, FL | $23.75 - $29 / hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144044552) |
+| Staff RN - CardioVascular ICU FT Nights | Torrance Memorial Medical Center | IL | $55.29- $80.45 / Hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144025929) |
+| RN Treatment Nurse | Ssi (us) Inc | San Jose, CA | $45.00 - $55.00 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144024836) |
+| LVN - Riverwalk | Ssi (us) Inc | Riverside, CA | $29-$33 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144024832) |
+| CNA (part time) - Sunrise Post Acute | Ssi (us) Inc | Banning, CA | $18.50 - $20.00 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144024827) |
+| LPN - FASTERCARE SARVER | Independence Health System | Butler, PA | $40/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144023711) |
+| Full-Time CNA (Evening Shift) | Goodwin Living | Alexandria, VA | $22.50 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144014347) |
+| RN - INPATIENT | The University of New Mexico Health Sciences Center | Albuquerque, NM | $38.18–$45.96/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144012624) |
+| Cardiology Nurse Practitioner / Physician Assistant (ACP) | Atria Health LLC | NY | $160,000 to $190,000 annually | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144003468) |
+| Registered Nurse (RN) - Shaker Heights | Centers For Dialysis Care | Shaker Heights, OH | $34.00 - $48.00 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996778) |
+| Care Manager (RN) - Must Reside in Arizona | Molina Healthcare | US | $26.41 - $51.49 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143995497) |
+| Care Manager, LTSS (RN) (Bilingual - Mandarin or Cantonese) | Molina Healthcare | CA | $26.41 - $61.79 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143995495) |
+| TERM Full-Time School Health Nurse (Community Health Nurse I/II, Grade 21/24) | Montgomery County Government | US | $73K–$88K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992471) |
+| Part-Time 10-Month School Health Nurse (Community Health Nurse I/II, Grade 21/24) | Montgomery County Government | US | $73K–$88K | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143992468) |
+| Full-Time 10-Month School Health Nurse (Community Health Nurse I/II, Grade 21/24) | Montgomery County Government | US | $73K–$88K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992461) |
+| Home Care LPN - Adamsville | UnitedHealth Group | Adamsville, TN | $22.90 to $34.35 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992068) |
+| Registered Nurse RN Weekend SIGN ON BONUS 5,000 | UnitedHealth Group | Spring Hill, FL | $34.46 - $51.69 hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992066) |
+| RN Hospice Nurse - PRN | UnitedHealth Group | Kingsport, TN | $36.35 to $54.55 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143992059) |
+| Radiology Recovery Per Diem RN, Days | Seattle Children's | Seattle, WA | $51.60 - $91.30 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143983016) |
+| Registered Nurse - PACU .875 FTE D/E | Seattle Children's | Bellevue, WA | $51.60 - $91.30 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143982522) |
+| Registered Nurse - Clinical Supervisor | Preferred Home Health Care & Nursing Services | Wilkes-Barre, PA | $80,000 annually | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143978046) |
+| Registered Nurse- Operating Room- Full Time | Mercyhealth (Wisconsin and Illinois) | IL | $34.45–$51.68/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143977185) |
+| Registered Nurse - Patient Educator (PRN) Immediate Openings - Douglassville, PA | Abbott | Reading, PA | $22.45 - $44.85 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143970452) |
+| Registered Nurse - Patient Educator (PRN) Immediate Openings - Pueblo, CO | Abbott | Pueblo, CO | $22.45 - $44.85 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143969720) |
+| LPN Visit Nurse | Accurate Home Care | Apple Valley, MN | $54K–$78K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143968660) |
+| Part Time Medical Assistant/ EMT/ LPN | Allergy Partners Pllc | VA | $19.81 - $24.00 Hourly | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143968181) |
+| Registered Nurse - 8N Surgical Neurology/Spine - 12hr Nights | Cedars-Sinai | Los Angeles, CA | $220 an hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143966962) |
+| Nursing Assistant, Full-time, PACU, 10hr days- Marina Hospital | Cedars-Sinai | Marina Del Rey, CA | $25.00 - $25.00 an hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143966960) |
+| Hospice Admissions Registered Nurse (RN) | Bristol Hospice | Atlanta, GA | $90K–$93K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143965194) |
+| CNA - Fort Collins | Bristol Hospice | Frederick, CO | $22–$24/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143965192) |
+| On Call RN - 7 on 7 off | Bristol Hospice | Frederick, CO | $92K–$94K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143965191) |
+| Virtual Psychiatric Mental Health Nurse Practitioner (PHMNP) | Amae Health | Remote (CA) | $160–$175/hr | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143962652) |
+| TDY Nurse Practitioner - Sub Regional Clinic | YKHC | AK | $113.75/hr | Contract | 2026-12-24 | [View](https://veritahire.com/j/143962071) |
+| CNA Scholarship Event (MorseLife and South Florida Healthcare Institute) - Event 1/05/2027 | Morselife Health System, Inc. | West Palm Beach, FL | $16.00 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143953093) |
+| Temporary Part-Time Hospital Unit RN | J.d. Mccarty Center | Norman, OK | $43.00 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143949824) |
+| Hospital Unit RN- Nightshift | J.d. Mccarty Center | Norman, OK | $71,280.00 per year | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143949812) |
+| Hospital Unit RN - Dayshift | J.d. Mccarty Center | Norman, OK | $71,280.00 per year | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143949811) |
+| Full Time 2P-10P Charge Nurse | The Springs Of Arkansas Consulting Services | El Dorado, AR | $21–$25/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143949621) |
+| Certified Nursing Assistant (CNA) | Priority Life Care, LLC | Round Rock, TX | $18 - $21.25 / Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143948526) |
+| PUBLIC HEALTH NURSE | Alamance County Government | Alamance County, NC | $63K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143948393) |
+| Licensed Practical Nurse (LPN) | Complete Care | Phillipsburg, NJ | $30–$35/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143942727) |
+| CNA Training - Free Tuition | Garden Spot Village | Akron, PA | $18.75 an hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143939831) |
+| Licensed Practical Nurse- LPN- Part Time | Garden Spot Village | Zieglerville, PA | $31.50 an hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143939828) |
+| Personal Care -Nurse Aide- Nights | Garden Spot Village | Zieglerville, PA | $17.25 an hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143939827) |
+| Registered Nurse OBGYN (6185) | Brockton Neighborhood Health Center | Brockton, MA | $37.00 - $49.42 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143938879) |
+| Licensed Practical Nurse/Team Nurse | Neighborhood Family Practice | ABR - Cleveland, OH | $25.00 - $31.00 | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143937776) |
+| Unit Manager RN | Icare Health Network | Bloomfield, CT | $80K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143937269) |
+| 1:1 Nurse Special Education Part Time | Medford Public Schools | Medford, OR | $45 per hour | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143934192) |
+| Registered Nurse RN | Ecumen | Minneapolis, MN | $40.00 to $45.00 per hour | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143933042) |
+| RN, LPN or MA - Specialty Clinic PRN | Northfield Hospital + Clinics | Moab, UT | $32.92–$46.88/hr | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143932871) |
+| Nurse Practitioner | Cortica | Cary, NC | $127K–$158K | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143932660) |
+| Advanced Practice Provider (PA/NP) | Cowlitz Indian Tribe | Vancouver, WA | $155,272.00 - $193,856.00 Salary | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143930602) |
+| Registered Nurse - Nurse Care Supervisor | Cowlitz Indian Tribe | Longview, WA | $129,272.00 - $161,720.00 Salary | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143930599) |
+| CNA Full and Part time Signing Bonus | Kline Galland | Seattle, WA | $23.00 - $25.00 Hourly | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143928923) |
+| RN - Progressive Care Unit - CNRVMC - Nights | Carilion Clinic | Christiansburg, VA | $33.52–$50.28/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143928196) |
+| RN - Inpatient Dialysis | Carilion Clinic | Roanoke, VA | $33.52–$50.28/hr | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143928178) |
+| Clinical Nurse I: Medical-8th Floor (Oncology) | Hoag | Newport Beach, CA | $51.28 - $79.00/hour | - | 2026-12-24 | [View](https://veritahire.com/j/144097893) |
+| REGISTERED NURSE - 7W MED | Aspirus Health | Duluth, MN | $45.02–$68.87/hr | - | 2026-12-24 | [View](https://veritahire.com/j/144092352) |
+| CNA HHA The Residence at Watertown Square | Lcb Senior Living, LLC | MA | $21.00 - $24.00 Hourly | - | 2026-12-24 | [View](https://veritahire.com/j/144084046) |
+| CNA HHA The Residence at Boylston Place | Lcb Senior Living, LLC | MA | $21.00 - $23.00 Hourly | - | 2026-12-24 | [View](https://veritahire.com/j/144083993) |
+| CNA HHA the Residence at Bedford | Lcb Senior Living, LLC | The Residence at Bedford - Bedford, MA | $21.00 - $24.00 Hourly | - | 2026-12-24 | [View](https://veritahire.com/j/144083931) |
+| Psychiatric/DD Nurse | State of Ohio | Tiffin, OH | $36.01 per hour | - | 2026-12-24 | [View](https://veritahire.com/j/144059726) |
+| Registered Nurse RN | Nuclear Care Partners | Newport, WA | $48–$58/hr | - | 2026-12-24 | [View](https://veritahire.com/j/143996175) |
+| Registered Nurse I Private Duty Nurse | Accurate Home Care | Cambridge, MN | $38.25/ hour | - | 2026-12-24 | [View](https://veritahire.com/j/143968656) |
+| Licensed Practical Nurse / Private Duty Nurse | Accurate Home Care | Cambridge, MN | $27.75/hour | - | 2026-12-24 | [View](https://veritahire.com/j/143968654) |
+| LVN - Urgent Care - Culver City - $3,000 Sign On Bonus | Cedars-Sinai | Culver City, CA | $30.59 - $47.41 an hour | - | 2026-12-24 | [View](https://veritahire.com/j/143966963) |
+| Licensed Practical Nurse II | Howard County Department of Fire & Rescue Services | Ellicott City, MD | $59,305.00 - $60,491.00/ year, with potential growth to $93,533. | - | 2026-12-24 | [View](https://veritahire.com/j/143936997) |
+| Licensed Practical Nurse - Jail Clinic | Josephine County | Grants Pass, OR | $64K–$66K | - | 2026-12-24 | [View](https://veritahire.com/j/143930585) |
+| Registered Nurse (RN), (PRN) | Proactive Md | NY | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144125995) |
+| Ped Nurse Practitioner or Physician Assistant - Cardiology Des Moines | Children's Nebraska | Des Moines, IA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144125783) |
+| Staff RN - Bedside - Centralized Radiology Nursing | Children's Nebraska | Omaha, NE | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144125780) |
+| Certified Nursing Assistant (CNA) - Orthopedics - FT Days | Children's Nebraska | Omaha, NE | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144125776) |
+| LPN- Licensed Practical Nurse | Dial Senior Living | Deer Park, IL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144125433) |
+| RN - Chillicothe Emergency Department (Midshift 3p-3a)) PT | Adena Health System | Chillicothe, OH | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144123879) |
+| Nurse Staff RN/LPN-90% Nights - Medical Surgical | Adena Health System | Washington Court House, OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144123872) |
+| Nurse Aide | Hudson Regional Hospital | Secaucus, NJ | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144117857) |
+| Nursing Internship Coordinator | Bryant & Stratton College | Akron, OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144117456) |
+| RN - Intensive Care Unit (ICU) (Travel) | Medasource | Richmond, VA | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144117434) |
+| RN - Emergency Room (ER) (Travel) | Medasource | Richmond, VA | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144117431) |
+| RN - Cardiovascular ICU (Travel) | Medasource | Reston, VA | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144117429) |
+| Experienced RN/Registered Nurse (DAYS) - Behavioral Health Emergency Department | Duke University | Durham, NC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144117065) |
+| Nursing Care Assistant (CNA) - Med/Surg Stepdown | Duke University | Raleigh, NC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144117055) |
+| Experienced Registered Nurse (RN) ICU | Duke University | Durham, NC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144117045) |
+| Hospice Registered Nurse (RN) - Anderson | PruittHealth | Anderson, SC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144115216) |
+| Registered Nurse RN Home Health | PruittHealth | Tallahassee, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144115213) |
+| Licensed Practical Nurse LPN Home Health | PruittHealth | Winder, GA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144115198) |
+| Licensed Practical Nurse | Akron Children's Hospital | Trumbull, OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144113076) |
+| Registered Nurse Care Manager Plus | Akron Children's Hospital | Akron, OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144113072) |
+| Nurse Practitioner or Physician Assistant - Emergency Medicine | Texas Children's Hospital | The Woodlands, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144112557) |
+| RN - Registered Procedure Nurse - Dermatology Clinic - Part Time | Uab Medicine | Montgomery, AL | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144099926) |
+| Hospice Field RN- Registered Nurse | Choice Health At Home | Oklahoma City, OK | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144097089) |
+| UT Health ET Home Health Field LVN | Choice Health At Home | Palestine, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144097066) |
+| Home Health Field RN (PRN) | Choice Health At Home | Sarasota, FL | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144097010) |
+| Telephonic Nurse Case Manager II | Elevance Health | Independence, OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144092477) |
+| Nurse Case Mgr II (US) | Elevance Health | St. Louis, MO | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144092425) |
+| Hospice RN, $10,000 Bonus | Graham Healthcare Group | Carlisle, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144092369) |
+| CNA | Asbury Communities | Mechanicsburg, PA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144090319) |
+| RN | Asbury Communities | Wilmington, DE | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144090318) |
+| Registered Nurse - RN - Spinal Care - Days | Froedtert Health | MILWAUKEE, WI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144088291) |
+| Registered Nurse - RN - Engagement Triage - Days | Froedtert Health | MENOMONEE FALLS, WI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144088289) |
+| Registered Nurse - RN - Interventional Radiology - Days | Froedtert Health | MILWAUKEE, WI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144088280) |
+| Experienced RN/Registered Nurse (DAYS) - Behavioral Health Emergency Department | Duke Graduate and Professional Student Government (gpsg) | NC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144083625) |
+| CNA/HHA - Private Duty-Hollywood Area | Lifecare Hospitals | Hollywood, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144080123) |
+| Registered Nurse (RN), PICU (Full Time, Days) | Rady Children's Hospital Auxiliary | Orange, CA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144071300) |
+| Registered Nurse (RN), PICU (Full Time, Nights) | Rady Children's Hospital Auxiliary | Orange, CA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144071294) |
+| CNA Hospice Field - PRN | Empath Health | Venice, FL | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144070715) |
+| Ambulatory Clinic RN Care Coordinator - Part Time - Cancer Center | The University of Kansas Health System | Westwood, KS | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144063046) |
+| RN - Cardiac Tele - PT - Nights | The University of Kansas Health System | Olathe, KS | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144062714) |
+| RN - Otolaryngology Clinic PRN | Methodist Le Bonheur Healthcare | Shelby, TN | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144058546) |
+| Registered Nurse/RN | Rcm Engineering Group | Hendersonville, TN | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144054372) |
+| SMH Level 2 RN - PICU | Rcm Engineering Group | Rochester, NY | - | Contract | 2026-12-24 | [View](https://veritahire.com/j/144054370) |
+| Licensed Practical Nurse (Provider Clinical S | Saratoga Medical Healthcare Staffing | Ridgeville, SC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144053661) |
+| RN | Larkin Community Hospital | Hialeah, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144053580) |
+| Registered Nurse, Surgery, $25000 Bonus, Full Time, 07P-7:30A, RN-Highly Specialized | Baptist Health | Miami, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144052045) |
+| Registered Nurse, Med/Surg Neuro, 2C, $25000 Bonus, FT, 07P-7:30A, Specialty/Non-Procedural | Baptist Health | Miami, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144052030) |
+| Registered Nurse Ambulatory | Broward Health | Fort Lauderdale, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144050018) |
+| Trauma Performance Improvement Registered Nurse Coordinator | Tufts Medicine | Lowell, MA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144048313) |
+| Registered Nurse - Prep/Recovery - Full Time | Guthrie | Sayre, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144046385) |
+| Bilingual LVN | The Cigna Group | Midland, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144044652) |
+| BAYLOR DAYS - Licensed Practical Nurse | Mental Health Resource Center, Inc. | Jacksonville, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144026134) |
+| Clinical RN II | Spartanburg Medical Center - Mary Black Campus | Spartanburg, SC | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144025720) |
+| Registered Nurse (RN)-Plastics/Reconstructive/Weight Loss Surgery | Spartanburg Medical Center - Mary Black Campus | Spartanburg, SC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144025674) |
+| Weekend Staffing Team RN-Level 2-Plastics/Reconstructive/Weight Loss Surgery | Spartanburg Medical Center - Mary Black Campus | Spartanburg, SC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144025673) |
+| Home Infusion Nurse for a new facility in Suffolk, VA! | United Future | Suffolk, VA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144024426) |
+| Cardiovascular Operating Room RN | United Future | Houston, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144024396) |
+| LPN - CARDIOLOGY | Independence Health System | Butler, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144023722) |
+| Charge Nurse, RN | Vitalcore Health Strategies | Holly Springs, MS | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144023045) |
+| Registered Nurse (RN) | Vitalcore Health Strategies | Holly Springs, MS | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144023044) |
+| Psychiatric Nurse Practitioner - Full Time | Vitalcore Health Strategies | Jackson, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144022977) |
+| RN ICU | Corewell Health | Grosse Pointe, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144022261) |
+| Nurse Tech ED | Corewell Health | Zeeland, MI | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144022159) |
+| RN Cath Lab Prep/Recovery | Corewell Health | Grand Rapids, MI | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144022124) |
+| Nurse Technician (RN Student), ICU | Drh Health | Inc - Duncan, OK | - | Internship | 2026-12-24 | [View](https://veritahire.com/j/144019161) |
+| Registered Nurse (RN) - Inpatient Surgery - Mary Immaculate Hospital | Bon Secours Health System | Newport News, VA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144016450) |
+| Registered Nurse (RN) - Labor and Delivery - Mary Immaculate Hospital | Bon Secours Health System | Newport News, VA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144016440) |
+| Licensed Practical Nurse (LPN) - Emergency Department (ED) - Southside Medical Center | Bon Secours Health System | Petersburg, VA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144016439) |
+| Staff Nurse - Sedation - 36hr | Connecticut Children's | CT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144014710) |
+| Staff Nurse - Main Operating Room - 40hr | Connecticut Children's | Hartford, CT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144014709) |
+| RN Home Health (PRN) | Goodwin Living | Alexandria, VA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144014350) |
+| Hospice Admissions Nurse - Full Time - 5K sign on bonus | Goodwin Living | Alexandria, VA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/144014348) |
+| Addiction Medicine Physician or Nurse Practitioner (Part-Time) | Spero Health | bowling green, KY | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/144012643) |
+| CNA Paid Training Class Provided with Position | The Goodman Group | MISSOULA, MT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996902) |
+| Nurse Practitioner - Hospice and Palliative Care | First Choice Home Health and Hospice | Boise, ID | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143996321) |
+| Licensed Practical Nurse | Recovery Centers of America | Indianapolis, IN | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143996288) |
+| Restorative Aide (CNA): The Bluffs Rehabilitation and Healthcare Center | Nexion Health | Vicksburg, MS | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996178) |
+| CNA PT | Nuclear Care Partners | Henderson, NV | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143996176) |
+| Licensed Vocational Nurse | Regency Integrated Health Services, LLC | Smithville, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996138) |
+| Registered Nurse | Regency Integrated Health Services, LLC | San Antonio, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996136) |
+| Registered Nurse Overnight Supervisor | Regency Integrated Health Services, LLC | Austin, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143996135) |
+| CNA Trainee | Finger Lakes Health | Waterloo, NY | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992982) |
+| Dean of Colleges (RN) Finger Lakes Health College of Nursing and Marion S. Whelan School of Practical Nursing | Finger Lakes Health | Geneva, NY | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992927) |
+| LPN Urgent Care Seneca Falls, NY Full Time | Finger Lakes Health | Seneca Falls, NY | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143992848) |
+| Respiratory Therapist / Nurse | Lincare | Jacksonville, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992409) |
+| Home Health Licensed Practical Nurse (LPN) | Eden Health (home Health, Hospice, Home Care) | Coeur d' Alene, ID | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992263) |
+| Nurse Practitioner | Carehere LLC | Hesston, KS | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992161) |
+| Registered Nurse, Care Manager | Carehere LLC | Rio Rancho, NM | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992159) |
+| Licensed Practical Nurse | Carehere LLC | Hesston, KS | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143992158) |
+| Licensed Practical Nurse | Archcare | Staten Island, NY | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143992133) |
+| Community Health Nurse FFS | Archcare | Valhalla, NY | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143992132) |
+| Full-Time Registered Nurse-Emergency Department | Ashe Memorial Hospital | Jefferson, NC | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143989921) |
+| PRN Registered Nurse-Emergency Department | Ashe Memorial Hospital | Jefferson, NC | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143989910) |
+| License Practical Nurse (LPN) | Meridian Healthcare | OH | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143981746) |
+| Nurse Practitioner - Sign On Bonus $10,000 | GoHealth Urgent Care | Springdale West Sunset - Sprindale, AR | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143978824) |
+| RN Acute Care Float Pool FT Nights | Trinity Health | Saint Alphonsus Medical Center - Nampa, ID | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143976383) |
+| Certified Nursing Assistant CNA | Brookdale Senior Living | Ann Arbor, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974521) |
+| RN Unit Manager- Up to $2500 Sign On Bonus | Brookdale Senior Living | Greenwood Village, CO | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974497) |
+| CNA | Brookdale Senior Living | Carmel, IN | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974484) |
+| Dialysis RN | Encompass Health | Greenville, SC | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143974448) |
+| Staff Development Coordinator RN | Ciena Healthcare | Detroit, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974424) |
+| MDS Nurse RN | Ciena Healthcare | Troy, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974422) |
+| Certified Nursing Assistant (CNA) | Ciena Healthcare | Wayne, MI | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143974412) |
+| Wound Care Nurse Practitioner | Remote Teletherapist (1099 Contractor) - Seasoned Recruitment | Olympia, WA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143973877) |
+| RN - Staff, Psych Crisis Center 36HR Night Flex (7pm-7:30am) Episcopal Campus | Temple Health – Temple University Health System | Philadelphia, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143969983) |
+| STAFF RN, 1 Med Surg 36HR Night Flex (6:45pm-7:15am) FCCC | Temple Health – Temple University Health System | Philadelphia, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143969982) |
+| RN-STAFF/CLIN NURSE Operating Room 36HR Day Flex (7am-7:30pm) | Temple Health – Temple University Health System | Philadelphia, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143969977) |
+| Medical Professional, LPN | Octapharma Plasma, Inc. | Indianapolis, IN | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143968655) |
+| Supplemental Professional Student Nurse, Ortho Trauma Acute Care (OTAC) - Days/Nights at TMC | Memorial Hermann | Houston, TX | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143967695) |
+| Registered Nurse- General Med Surg/Tele, Day | Memorial Hermann | Houston, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143967692) |
+| Registered Nurse- Level II NICU, Nights | Memorial Hermann | Sugar Land, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143967268) |
+| LVN/LPN | Crossover Health | Austin, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143965103) |
+| RN Flex Pool (Critical Care) - Part-time Night Shift | St. Tammany Health System | Covington, LA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143959407) |
+| RN Care Coordinator Per Diem | St. Tammany Health System | Covington, LA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143959291) |
+| CNA Scholarship Opportunity Event- 01/14/2027 & 01/19/2027 | Morselife Health System, Inc. | West Palm Beach, FL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143953097) |
+| Certified Nursing Assistant (CNA) - 6 AM to 2 PM Shift | The Springs Of Arkansas Consulting Services | El Dorado, AR | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143949622) |
+| Certified Nursing Assistant- Evening Shift | The Alden Network | Chicago, IL | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143949478) |
+| Registered Nurse (RN) / NICU/ FT / Nights | Baylor Scott & White Medical Center - Frisco | Frisco, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143948949) |
+| RN- Med/Tele, The General (PRN) | Baton Rouge Rehabilitation Hospital, LLC | Baton Rouge, LA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143947358) |
+| RN - Psych (Part time nights) | Baton Rouge Rehabilitation Hospital, LLC | Baton Rouge, LA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143947356) |
+| Registered Nurse Show Low Hourly | Haven Health Group | Show Low, AZ | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143947330) |
+| Licensed Practical Nurse Show Low Hourly | Haven Health Group | Show Low, AZ | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143947328) |
+| Certified Nursing Assistant Show Low Hourly | Haven Health Group | Show Low, AZ | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143947327) |
+| Healthcare Coordinator, RN | Jaybird Senior Living | Monticello, MN | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143947302) |
+| Registered Nurse | Legacy Hospice | Southaven, MS | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143942880) |
+| RN Unit Manager | Complete Care | Meriden, CT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143942730) |
+| LPN Licensed Practical Nurse | Complete Care | Naugatuck, CT | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143942728) |
+| RN-Lactation Nurse PRN - IBCLC | Jackson Hospital | Montgomery, AL | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143940529) |
+| TRIAGE NURSE - GYN CLINIC | Pella Regional Health Center | Pella, IA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143940302) |
+| Hospice RN Case Manager Chester PA | Ocean Healthcare Management Llc | West Chester, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143940182) |
+| CNA for Private Home Care (Serve the Denver Metro Area) | Christian Living Communities | Englewood, CO | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143939251) |
+| RN Supervisor Registered Nurse | Catholic Health Services Llc Dba Catholic Health Group | Exton, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143938958) |
+| RN MDS Coordinator | Civita Care Centers | Waterford, CT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143938911) |
+| Wellness Director - RN/LPN | Morningstar Senior Living | Englewood, CO | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143938367) |
+| Pediatric Nurse, Overnight, Middletown, NY | Sunshine Homecare Services | New City, NY | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143937726) |
+| Nurse Manager 1 | Bartlett Regional Hospital | Juneau, AK | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143937604) |
+| Registered Nurse | Adelbrook | Cromwell, CT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143937362) |
+| LPN/RN PT D | Hillcrest Health & Living | Omaha, NE | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143936344) |
+| Registered Nurse - PRN | VitalCaring Group | Longview, TX | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143934698) |
+| RN III - Pediatrics Neurodevelopmental Clinic | UTHealth Houston (The University of Texas Health Science Center at Houston) | Texas Medical Center-Houston, TX | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143933627) |
+| Nurse Practitioner - Ob/Gyn (Casual) | UTHealth Houston (The University of Texas Health Science Center at Houston) | Texas Medical Center-Houston, TX | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143933577) |
+| Clinical Advisor Registered Nurse -New Jersey | Medzed | Jersey City, NJ | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143931308) |
+| Senior Mental Health Registered Nurse - 12hr (PT-Nights) | Orange County Global Medical Center | Santa Ana, CA | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143931171) |
+| Surgery Charge Nurse 12hr FT (Evenings) | Orange County Global Medical Center | Santa Ana, CA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143931170) |
+| RN PACU - Per Diem | Slocum Center For Orthopedics and Sports Medicine | Eugene, OR | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143930689) |
+| Registered Nurse, Postpartum, Per Diem | Valley Health System | Paramus, NJ | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143930590) |
+| Clinical Nurse - Benecard PBF | Benecard Pbf | Mechanicsburg, PA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143929247) |
+| Nurse Practitioner or Physician Assistant | Northeastern Vermont Regional Hospital | St. Johnsbury, VT | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143929084) |
+| Psychiatric Mental Health Nurse Practitioner | Deer Oaks - A Behavioral Health Organization | TX | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143928249) |
+| Resident Aide (CNA/RA) | Villas of Holly Brook | Jerseyville, IL | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143927802) |
+| REGISTERED NURSE - Full Time, Day Shift (Nursery) | St. Mary's Healthcare System For Children | Bayside, NY | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143927502) |
+| Home Health: RN NOC (after-hours, 11pm-8am) | Lifespark | Fridley, MN | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143924536) |
+| Home Health: Registered Nurse, RN Visit Nurse (part-time, evening) | Lifespark | St. Louis Park, MN | - | Part-time | 2026-12-24 | [View](https://veritahire.com/j/143924526) |
+| Certified Nursing Assistant (CNA) | Journey | Decatur, GA | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143921419) |
+| Licensed Practical Nurse | Marion Health | Marion, IN | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143915717) |
+| Registered Nurse (RN) | Calvert Home Health Care | Altus, OK | - | Full-time | 2026-12-24 | [View](https://veritahire.com/j/143915613) |
+| Graduate Nurse - Acute Care | Graham Regional Medical Center | TX | - | - | 2026-12-24 | [View](https://veritahire.com/j/144121000) |
+| IR RN - RADIOLOGY | Hudson Regional Hospital | Bayonne, NJ | - | - | 2026-12-24 | [View](https://veritahire.com/j/144117855) |
+| Women's Health Nurse Practitioner (WHNP) - Western Ave Clinic, South Bend | Indiana Health Centers, Inc. | IN | - | - | 2026-12-24 | [View](https://veritahire.com/j/144115790) |
+| Registered Nurse, Hospice | BAYADA Home Health Care | Richmond, VA | - | - | 2026-12-24 | [View](https://veritahire.com/j/144115605) |
+| Patient Care Assistant Nursing Resource Pool | Akron Children's Hospital | Akron, OH | - | - | 2026-12-24 | [View](https://veritahire.com/j/144113079) |
+| CERTIFIED NURSING ASSISTANT - MEDICAL PEDIATRICS | Aspirus Health | Wausau, WI | - | - | 2026-12-24 | [View](https://veritahire.com/j/144092357) |
+| Injection Room Nurse/Front Office (LPN/RN) | Family Allergy & Asthma | La Grange, KY | - | - | 2026-12-24 | [View](https://veritahire.com/j/144083807) |
+| Clinic Nurse (LPN/RN) | Family Allergy & Asthma | Louisville, KY | - | - | 2026-12-24 | [View](https://veritahire.com/j/144083806) |
+| Clinic & Injection Room Nurse (MA/LPN/RN) | Family Allergy & Asthma | Jefferson City, MO | - | - | 2026-12-24 | [View](https://veritahire.com/j/144083801) |
+| Nursing Care Assistant (CNA) - Med/Surg Stepdown | Duke Graduate and Professional Student Government (gpsg) | NC | - | - | 2026-12-24 | [View](https://veritahire.com/j/144083597) |
+| Registered Nurse - Operating Room - Duke Health Cary | Duke Graduate and Professional Student Government (gpsg) | NC | - | - | 2026-12-24 | [View](https://veritahire.com/j/144083594) |
+| RN Med Surg | Baptist Health (Arkansas) | Conway, AR | - | - | 2026-12-24 | [View](https://veritahire.com/j/144081613) |
+| IVR Cath Lab RN I | Baptist Health (Arkansas) | Conway, AR | - | - | 2026-12-24 | [View](https://veritahire.com/j/144081573) |
+| Registered Nurse (RN) - Home Health | Lifecare Hospitals | San Antonio, TX | - | - | 2026-12-24 | [View](https://veritahire.com/j/144080079) |
+| Clinical Resource Nurse - Home Health | Empath Health | Naples, FL | - | - | 2026-12-24 | [View](https://veritahire.com/j/144070800) |
+| Registered Nurse | Cargill | RI | - | - | 2026-12-24 | [View](https://veritahire.com/j/144069507) |
+| RN Overnight Supervisor | Cadia Healthcare | Wilmington, DE | - | - | 2026-12-24 | [View](https://veritahire.com/j/144066903) |
+| Licensed Practical Nurse / LPN, Primary Care | Monarch | Wilson, NC | - | - | 2026-12-24 | [View](https://veritahire.com/j/144065354) |
+| Ambulatory RN Clinical Care Coordinator-Head/Neck/Lung | The University of Kansas Health System | Westwood, KS | - | - | 2026-12-24 | [View](https://veritahire.com/j/144062876) |
+| ER Registered Nurse - Weatherford | Totalcare | Weatherford, TX | - | - | 2026-12-24 | [View](https://veritahire.com/j/144053581) |
+| RN HOSPITAL IP CVU (.9 FTE) | Billings Clinic | Billings, MT | - | - | 2026-12-24 | [View](https://veritahire.com/j/144048867) |
+| Nurse Practitioner or Physician Assistant - Neuro-Oncology | Billings Clinic | BILLINGS, MT | - | - | 2026-12-24 | [View](https://veritahire.com/j/144048864) |
+| Residential Faculty / Clinical Nursing | Maricopa County Community College District | AZ | - | - | 2026-12-24 | [View](https://veritahire.com/j/144018410) |
+| Registered Nurse - Hospice Case Manager | Bluegrass Care Navigators | Cynthiana, KY | - | - | 2026-12-24 | [View](https://veritahire.com/j/144001234) |
+| Hospice Admissions Nurse | Bluegrass Care Navigators | Lexington, KY | - | - | 2026-12-24 | [View](https://veritahire.com/j/144001226) |
+| RN - Charge - Pre-Post | Baptist Health Care | Pensacola, FL | - | - | 2026-12-24 | [View](https://veritahire.com/j/143996421) |
+| Registered Nurse | Valor Healthcare | TX | - | - | 2026-12-24 | [View](https://veritahire.com/j/143974626) |
+| Registered Nurse | Encompass Health | Dayton, OH | - | - | 2026-12-24 | [View](https://veritahire.com/j/143974447) |
+| Nursing Assistant | Encompass Health | Dayton, OH | - | - | 2026-12-24 | [View](https://veritahire.com/j/143974444) |
+| CMA/LPN or RN -Pediatrics - Poplar Bluff, MO | Missouri Highlands Health Care | Poplar Bluff, MO | - | - | 2026-12-24 | [View](https://veritahire.com/j/143972614) |
+| Connect Pediatrics In-Home Nurse (RN/LVN) | Connect Pediatrics | Temple, TX | - | - | 2026-12-24 | [View](https://veritahire.com/j/143968680) |
+| Staff Nurse | The Brooklyn Hospital Center | Brooklyn, NY | - | - | 2026-12-24 | [View](https://veritahire.com/j/143947607) |
+| Psychiatric Mental Health Nurse Practitioner, PMHNP - $5K Sign on Bonus | Sequoia Care | Hayesville, NC | - | - | 2026-12-24 | [View](https://veritahire.com/j/143945832) |
+| Registered Nurse - School Based Health - BMS @ Patterson High School | Baltimore Medical System | Baltimore, MD | - | - | 2026-12-24 | [View](https://veritahire.com/j/143941274) |
+| RN Clinical Coordinator/ Educator | Jackson Hospital | Montgomery, AL | - | - | 2026-12-24 | [View](https://veritahire.com/j/143940527) |
+| Urgent Care - Physician Assistant (or) Nurse Practitioner | Bestmed / Urgent Care / Primary Care | Butte, MT | - | - | 2026-12-24 | [View](https://veritahire.com/j/143936987) |
+| RN / CARDIAC INTENSIVE CARE UNIT | Uab Medical West Hospital | McCalla, AL | - | - | 2026-12-24 | [View](https://veritahire.com/j/143931765) |
+| CNA (Senior Mental Health) 12 Hour- PD-Nights | Orange County Global Medical Center | Santa Ana, CA | - | - | 2026-12-24 | [View](https://veritahire.com/j/143931172) |
+| RN PACU | Slocum Center For Orthopedics and Sports Medicine | Eugene, OR | - | - | 2026-12-24 | [View](https://veritahire.com/j/143930688) |
+| Review Nurse, Medical Frailty | Alliant Health Solutions | Louisville, KY | - | - | 2026-12-24 | [View](https://veritahire.com/j/143930646) |
+| Registered Nurse (IMT/Janian) R3 | Center For Urban Community Services / Cucs | NY | - | - | 2026-12-24 | [View](https://veritahire.com/j/143928915) |
+| Registered Nurse | Five Star Nursing | Uniondale, NY | - | - | 2026-12-24 | [View](https://veritahire.com/j/143924201) |
+| Licensed Practical Nurse | Five Star Nursing | Uniondale, NY | - | - | 2026-12-24 | [View](https://veritahire.com/j/143924189) |
+| Aesthetic Registered Nurse | Skin Laundry | Rancho Cucamonga, CA | - | - | 2026-12-24 | [View](https://veritahire.com/j/143916716) |
+| Psychiatric Nurse Practitioner | Compass Health Center | Brookfield, WI | - | - | 2026-12-24 | [View](https://veritahire.com/j/143916528) |
 <!-- jobs:end -->
 
 ## Data and reuse
